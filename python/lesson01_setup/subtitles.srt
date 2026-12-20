@@ -1,0 +1,573 @@
+1
+00:00:00,250 --> 00:00:07,311
+Welcome to Gyan Builds AI. This is lesson one
+of the Gen A I and Agentic A I course:
+
+2
+00:00:07,311 --> 00:00:08,404
+Python setup.
+
+3
+00:00:08,854 --> 00:00:14,961
+To build A I apps and agents, we first need
+Python, so we start right from zero.
+
+4
+00:00:15,411 --> 00:00:16,665
+Here's today's plan.
+
+5
+00:00:17,115 --> 00:00:22,429
+What Python is, and how it runs your
+code: compiler versus interpreter.
+
+6
+00:00:22,879 --> 00:00:25,454
+Why Python is the language of A I.
+
+7
+00:00:25,904 --> 00:00:30,130
+Installing Python and VS Code,
+on Windows and Mac.
+
+8
+00:00:30,580 --> 00:00:32,455
+The different ways to run Python.
+
+9
+00:00:32,905 --> 00:00:37,383
+And your first program, with the first
+two errors every beginner meets.
+
+10
+00:00:37,833 --> 00:00:43,519
+Every file is commented line by line, and the
+notes are in the course repo, so you
+
+11
+00:00:43,519 --> 00:00:44,698
+can revise later.
+
+12
+00:00:45,383 --> 00:00:46,914
+First: what is Python?
+
+13
+00:00:47,364 --> 00:00:52,078
+Python is a programming language: a way to
+give instructions to the computer.
+
+14
+00:00:52,528 --> 00:00:57,737
+It was created by Guido van Rossum, and
+released in nineteen ninety one.
+
+15
+00:00:58,187 --> 00:01:04,202
+Like English has grammar, every language has
+rules. In programming, the rules are
+
+16
+00:01:04,202 --> 00:01:05,241
+called syntax.
+
+17
+00:01:05,691 --> 00:01:13,929
+And Python's syntax is short and easy to read.
+For example, x equals ten. No type,
+
+18
+00:01:13,929 --> 00:01:15,235
+no semicolon.
+
+19
+00:01:15,685 --> 00:01:21,787
+Now, how does the computer run it? Two
+ways: a compiler, or an interpreter.
+
+20
+00:01:22,237 --> 00:01:28,765
+A compiler, used by C and Java, checks all the
+lines first, lists every error, and
+
+21
+00:01:28,765 --> 00:01:31,552
+runs only when everything is fixed.
+
+22
+00:01:32,002 --> 00:01:38,632
+An interpreter, used by Python, runs your code
+line by line, and stops at the first
+
+23
+00:01:38,632 --> 00:01:39,432
+error.
+
+24
+00:01:39,562 --> 00:01:45,791
+That's why Python is easy to learn and debug:
+you see the result of every line, and
+
+25
+00:01:45,791 --> 00:01:47,592
+exactly where it failed.
+
+26
+00:01:48,283 --> 00:01:50,332
+Why do we use Python for A I?
+
+27
+00:01:50,782 --> 00:01:57,297
+One: it's high level. You write what you want,
+and Python handles memory and other
+
+28
+00:01:57,297 --> 00:01:58,728
+low level details.
+
+29
+00:01:59,178 --> 00:02:05,709
+Two: it's portable. The same code runs on
+Windows, Mac, Linux, and the cloud.
+
+30
+00:02:06,159 --> 00:02:12,805
+Three, and most important for us: libraries.
+Ready-made code for data, machine
+
+31
+00:02:12,805 --> 00:02:14,338
+learning, and A I.
+
+32
+00:02:14,788 --> 00:02:20,774
+So Python has two layers: core Python, which
+everyone learns, and the libraries for
+
+33
+00:02:20,774 --> 00:02:21,574
+your role.
+
+34
+00:02:21,945 --> 00:02:29,744
+For us, that role is A I: data, machine
+learning, Gen A I and agents. Core Python
+
+35
+00:02:29,744 --> 00:02:30,899
+comes first.
+
+36
+00:02:31,583 --> 00:02:33,291
+Let's open VS Code.
+
+37
+00:02:33,741 --> 00:02:36,364
+Code on the left, the
+terminal on the right.
+
+38
+00:02:36,814 --> 00:02:40,099
+In the terminal, we go into
+the lesson one folder.
+
+39
+00:02:40,783 --> 00:02:43,716
+Now, let's install everything we need.
+
+40
+00:02:44,166 --> 00:02:50,547
+Step one: go to python dot org, open downloads,
+and download the latest Python 3 for
+
+41
+00:02:50,547 --> 00:02:51,611
+your computer.
+
+42
+00:02:52,061 --> 00:02:58,846
+On Windows, run the installer and tick the
+box: add python dot exe to PATH. Don't
+
+43
+00:02:58,846 --> 00:03:00,019
+miss this one.
+
+44
+00:03:00,469 --> 00:03:05,727
+On a Mac, open the dot p k g file
+and click continue. Done.
+
+45
+00:03:06,177 --> 00:03:12,721
+Step two: install VS Code from code dot visual
+studio dot com. It's the free editor
+
+46
+00:03:12,721 --> 00:03:14,929
+we use for the whole course.
+
+47
+00:03:15,379 --> 00:03:21,656
+Step three: in VS Code, open extensions, and
+install the Python extension from
+
+48
+00:03:21,656 --> 00:03:22,460
+Microsoft.
+
+49
+00:03:22,910 --> 00:03:30,204
+Step four: check it. In a terminal, type python
+three dash dash version. On Windows,
+
+50
+00:03:30,204 --> 00:03:31,246
+just python.
+
+51
+00:03:31,950 --> 00:03:34,827
+First, let's check Python is installed.
+
+52
+00:03:35,277 --> 00:03:38,575
+In the terminal: python
+three, dash dash version.
+
+53
+00:03:39,025 --> 00:03:40,713
+Python three point one two.
+
+54
+00:03:41,163 --> 00:03:43,309
+Yours may be newer, that's fine.
+
+55
+00:03:44,017 --> 00:03:48,398
+There are a few ways to run
+Python. Let's compare them.
+
+56
+00:03:48,848 --> 00:03:52,860
+Here's the table: the tool, what
+it is, and when to use it.
+
+57
+00:03:53,310 --> 00:03:59,072
+The terminal: type a command like python
+three, and a file name. Quick checks and
+
+58
+00:03:59,072 --> 00:04:00,210
+running scripts.
+
+59
+00:04:00,660 --> 00:04:08,063
+A dot p y file in VS Code: a saved program you
+can run again and again. This is what
+
+60
+00:04:08,063 --> 00:04:09,385
+we'll use most.
+
+61
+00:04:09,835 --> 00:04:16,657
+A Jupyter notebook: cells you run one by one,
+with the output under each cell. Great
+
+62
+00:04:16,657 --> 00:04:19,012
+for data and A I experiments.
+
+63
+00:04:19,462 --> 00:04:25,054
+And Google Colab: notebooks in the browser,
+with a free G P U, for heavy deep
+
+64
+00:04:25,054 --> 00:04:26,143
+learning later.
+
+65
+00:04:26,593 --> 00:04:33,039
+In this course, we write dot p y files in VS
+Code, and run them in the terminal.
+
+66
+00:04:33,039 --> 00:04:36,100
+Code on the left, output on the right.
+
+67
+00:04:36,817 --> 00:04:40,456
+Now our first file: zero
+one hello dot p y.
+
+68
+00:04:40,906 --> 00:04:43,377
+The first comment line is the lesson name.
+
+69
+00:04:43,827 --> 00:04:51,017
+A hash starts a comment: Python ignores it,
+it's a note for humans. print hello A I,
+
+70
+00:04:51,017 --> 00:04:56,751
+in quotes, because it's text. print
+forty two, a number, no quotes.
+
+71
+00:04:57,201 --> 00:04:58,132
+Ten plus five.
+
+72
+00:04:58,582 --> 00:05:00,178
+Three values at once.
+
+73
+00:05:00,628 --> 00:05:03,344
+And two plus three, but inside quotes.
+
+74
+00:05:04,083 --> 00:05:07,072
+Run it with python three
+and the file name.
+
+75
+00:05:07,522 --> 00:05:08,393
+Hello A I.
+
+76
+00:05:08,843 --> 00:05:09,643
+Forty two.
+
+77
+00:05:09,982 --> 00:05:12,088
+Fifteen: Python calculated it.
+
+78
+00:05:12,538 --> 00:05:14,995
+Three values with spaces in between.
+
+79
+00:05:15,445 --> 00:05:19,322
+And two plus three stayed as text,
+because it's in quotes.
+
+80
+00:05:20,017 --> 00:05:22,518
+Now the first error every beginner meets.
+
+81
+00:05:22,968 --> 00:05:28,522
+Python is case sensitive: print with a small
+p is a built-in function, but Print
+
+82
+00:05:28,522 --> 00:05:31,368
+with a capital P means nothing to Python.
+
+83
+00:05:31,818 --> 00:05:38,500
+So it says: name error, name Print is not
+defined. And it even suggests: did you
+
+84
+00:05:38,500 --> 00:05:39,419
+mean print?
+
+85
+00:05:39,869 --> 00:05:46,333
+And remember the interpreter: the lines above
+the error already ran. Python stops
+
+86
+00:05:46,333 --> 00:05:48,009
+only at the bad line.
+
+87
+00:05:48,459 --> 00:05:51,934
+The fix: use the exact name,
+all small letters.
+
+88
+00:05:52,650 --> 00:05:56,208
+Now let's print one more line,
+but with a capital P.
+
+89
+00:05:56,917 --> 00:05:57,717
+Run it.
+
+90
+00:05:57,929 --> 00:06:03,566
+All the lines above ran, and then: name
+error, name Print is not defined.
+
+91
+00:06:04,016 --> 00:06:05,002
+Did you mean print?
+
+92
+00:06:05,717 --> 00:06:07,114
+The fix: a small p.
+
+93
+00:06:07,817 --> 00:06:08,617
+Run it.
+
+94
+00:06:08,829 --> 00:06:09,818
+Learning Python.
+
+95
+00:06:10,268 --> 00:06:11,068
+Fixed.
+
+96
+00:06:14,217 --> 00:06:16,853
+The second common error: a syntax error.
+
+97
+00:06:17,303 --> 00:06:23,468
+Text must start and end with a quote. If one
+quote is missing, the line breaks
+
+98
+00:06:23,468 --> 00:06:24,654
+Python's rules.
+
+99
+00:06:25,104 --> 00:06:31,127
+This one is different: Python checks the
+syntax of the whole file before it runs
+
+100
+00:06:31,127 --> 00:06:35,042
+anything. So NOTHING runs, not
+even the lines above.
+
+101
+00:06:35,492 --> 00:06:41,209
+So: a name error stops at its line, but a
+syntax error stops the whole file.
+
+102
+00:06:41,659 --> 00:06:45,084
+The fix: quotes must
+match, open and close.
+
+103
+00:06:45,783 --> 00:06:50,163
+One more line: print bye, but we
+forget the closing quote.
+
+104
+00:06:50,850 --> 00:06:51,650
+Run it.
+
+105
+00:06:51,862 --> 00:06:54,648
+Syntax error: unterminated string literal.
+
+106
+00:06:55,098 --> 00:06:59,717
+And look: nothing else ran this
+time, not even hello A I.
+
+107
+00:07:00,417 --> 00:07:01,973
+The fix: close the quote.
+
+108
+00:07:02,683 --> 00:07:03,483
+Run it.
+
+109
+00:07:03,695 --> 00:07:06,600
+Everything runs again, and bye at the end.
+
+110
+00:07:09,117 --> 00:07:09,917
+Quick recap.
+
+111
+00:07:10,273 --> 00:07:16,254
+Python: a language with simple syntax, run
+by an interpreter, line by line.
+
+112
+00:07:16,704 --> 00:07:21,842
+We use it for A I because it's high level,
+portable, and full of libraries.
+
+113
+00:07:22,292 --> 00:07:28,666
+Install Python from python dot org, and VS
+Code with the Python extension. On
+
+114
+00:07:28,666 --> 00:07:30,818
+Windows, tick add to PATH.
+
+115
+00:07:31,268 --> 00:07:33,782
+Check with python three dash dash version.
+
+116
+00:07:34,232 --> 00:07:39,042
+print shows values. Text goes in
+quotes, numbers don't.
+
+117
+00:07:39,492 --> 00:07:43,840
+Python is case sensitive: a
+capital P gives a name error.
+
+118
+00:07:44,290 --> 00:07:48,349
+A missing quote gives a syntax
+error, and then nothing runs.
+
+119
+00:07:49,050 --> 00:07:52,656
+Your turn. Practice is how
+you really learn.
+
+120
+00:07:53,106 --> 00:07:58,020
+Install Python and VS Code, and check
+your version in the terminal.
+
+121
+00:07:58,470 --> 00:08:04,565
+Create a file called about me dot p y, and
+print your name, your city's temperature
+
+122
+00:08:04,565 --> 00:08:06,988
+as a number, and ten plus twenty.
+
+123
+00:08:07,438 --> 00:08:13,654
+Then make both errors on purpose: a capital
+P, and a missing quote. Read the
+
+124
+00:08:13,654 --> 00:08:15,617
+messages, then fix them.
+
+125
+00:08:16,067 --> 00:08:20,881
+Post your output in the comments. The
+solution is in the course repo.
+
+126
+00:08:21,583 --> 00:08:29,066
+Next lesson: data and variables. How Python
+stores numbers, text and true or false.
+
+127
+00:08:29,516 --> 00:08:34,602
+Subscribe so you don't miss it.
+I'm Gyan. Keep building.
