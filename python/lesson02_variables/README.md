@@ -1,4 +1,4 @@
-# Gyan Builds AI · Lesson 2: Data and variables
+# Python Variables & Data Types Explained | Python for AI · Lesson 2
 
 Types of data, what a variable is, naming rules, del, and the four ways to assign values. Every line is commented, and every error is shown and fixed.
 

@@ -1,4 +1,4 @@
-# Gyan Builds AI · Lesson 5: input()
+# Python input() Explained + Mini AI App | Python for AI · Lesson 5
 
 input() always gives text, so we cast it (int, float). Nested casting, joining and repeating text with + and *, why not eval(), and a mini AI app that turns a question into a prompt.
 

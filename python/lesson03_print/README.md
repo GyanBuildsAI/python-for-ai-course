@@ -1,4 +1,4 @@
-# Gyan Builds AI · Lesson 3: Comments, keywords and print
+# Python print(), Comments & f-strings | Python for AI · Lesson 3
 
 Comments and docstrings, keyword vs function vs variable vs string, what a function is, and print(): sep, end, and the three ways to mix text with variables (comma, .format, f-string).
 

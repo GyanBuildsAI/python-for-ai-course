@@ -1,4 +1,4 @@
-# Gyan Builds AI · Lesson 4: Data types and type casting
+# Python Type Casting: int, float, str | Python for AI · Lesson 4
 
 type() and len(), then type casting with int(), float(), bool() and str(): from int, from float (int() cuts, round() rounds), and from text (only number text can become a number).
 

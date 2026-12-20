@@ -1,4 +1,4 @@
-# Gyan Builds AI · Lesson 1: Python and VS Code setup
+# Python + VS Code Setup for Beginners | Python for AI · Lesson 1
 
 Install Python and VS Code, then write and run your first program. Every line is commented.
 

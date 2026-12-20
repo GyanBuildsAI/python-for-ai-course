@@ -1,4 +1,4 @@
-# Gyan Builds AI · Lesson 0: Course introduction: Gen AI and Agentic AI
+# Python for AI Full Course: Roadmap to Gen AI & Agentic AI | Lesson 0
 
 What AI, Gen AI, AI agents and Agentic AI are, why learn them, the roadmap and the full syllabus. Plus a tiny agent loop in plain Python.
 
