@@ -1,0 +1,741 @@
+1
+00:00:00,250 --> 00:00:06,019
+Welcome to Gyan Builds AI. Lesson three:
+comments, keywords and print.
+
+2
+00:00:06,469 --> 00:00:12,179
+Today we learn to write notes in code, to
+read code like Python does, and to show
+
+3
+00:00:12,179 --> 00:00:13,448
+any output neatly.
+
+4
+00:00:13,898 --> 00:00:14,787
+Here's the plan.
+
+5
+00:00:15,237 --> 00:00:17,096
+Comments: notes for humans.
+
+6
+00:00:17,546 --> 00:00:22,406
+Keywords, functions, variables and
+strings: how to tell them apart.
+
+7
+00:00:22,856 --> 00:00:26,138
+What a function is: input in, output out.
+
+8
+00:00:26,588 --> 00:00:30,205
+print: values, variables, sep and end.
+
+9
+00:00:30,655 --> 00:00:37,054
+And mixing text with variables: three ways,
+including f-strings, which we'll use for
+
+10
+00:00:37,054 --> 00:00:38,349
+every A I prompt.
+
+11
+00:00:38,799 --> 00:00:45,065
+As always: board first, then commented code.
+The notes are in the course repo.
+
+12
+00:00:45,750 --> 00:00:47,458
+Let's open VS Code.
+
+13
+00:00:47,908 --> 00:00:50,530
+Code on the left, the
+terminal on the right.
+
+14
+00:00:50,980 --> 00:00:53,230
+We go into the lesson three folder.
+
+15
+00:00:53,917 --> 00:00:55,053
+First: comments.
+
+16
+00:00:55,503 --> 00:01:00,409
+A comment is a note for humans.
+Python ignores it completely.
+
+17
+00:01:00,859 --> 00:01:06,987
+A single line comment starts with a hash.
+Everything after the hash, on that line,
+
+18
+00:01:06,987 --> 00:01:07,809
+is ignored.
+
+19
+00:01:08,259 --> 00:01:14,601
+For a note over many lines, use three quotes
+at the start and the end. This is
+
+20
+00:01:14,601 --> 00:01:16,145
+called a docstring.
+
+21
+00:01:16,595 --> 00:01:23,745
+Why comment? So you, and others, understand
+the code later: what it does, and why.
+
+22
+00:01:24,195 --> 00:01:29,911
+A shortcut: select lines and press command
+slash on a Mac, or control slash on
+
+23
+00:01:29,911 --> 00:01:32,695
+Windows, to comment or uncomment them.
+
+24
+00:01:33,383 --> 00:01:36,528
+First file: zero one comments dot p y.
+
+25
+00:01:36,978 --> 00:01:39,660
+The first two lines are
+single line comments.
+
+26
+00:01:40,110 --> 00:01:45,759
+Then a docstring: three quotes, a note over
+two lines, and three quotes to close.
+
+27
+00:01:46,209 --> 00:01:48,943
+Then a print, but commented
+out with a hash.
+
+28
+00:01:49,393 --> 00:01:51,164
+A print with a note after it.
+
+29
+00:01:51,614 --> 00:01:52,962
+And one more print.
+
+30
+00:01:53,650 --> 00:01:54,450
+Run it.
+
+31
+00:01:54,662 --> 00:01:56,192
+Only two lines appear.
+
+32
+00:01:56,642 --> 00:02:01,037
+The comments, the docstring, and the
+commented print were all ignored.
+
+33
+00:02:01,750 --> 00:02:08,194
+Next: when you read code, every word is one
+of a few kinds. VS Code even colours
+
+34
+00:02:08,194 --> 00:02:09,564
+them differently.
+
+35
+00:02:10,014 --> 00:02:10,928
+Here's the table.
+
+36
+00:02:11,378 --> 00:02:18,434
+Keywords, like if, for, and class: Python's
+own reserved words. You can't use them
+
+37
+00:02:18,434 --> 00:02:19,234
+as names.
+
+38
+00:02:19,659 --> 00:02:25,848
+Built-in functions, like print, type and
+abs. They always have round brackets.
+
+39
+00:02:26,298 --> 00:02:31,473
+Variables: names you create. They
+must exist before you use them.
+
+40
+00:02:31,923 --> 00:02:34,100
+Strings: text inside quotes.
+
+41
+00:02:34,550 --> 00:02:36,838
+And numbers, with no quotes.
+
+42
+00:02:37,288 --> 00:02:43,622
+The key rule: text needs quotes. Without
+quotes, Python thinks it's a variable, and
+
+43
+00:02:43,622 --> 00:02:46,903
+if that variable doesn't
+exist: name error.
+
+44
+00:02:47,353 --> 00:02:53,694
+There are thirty five keywords. Don't memorise
+them: Python can list them for you.
+
+45
+00:02:54,383 --> 00:03:00,638
+File two: zero two keywords dot p y. import
+keyword: import is itself a keyword.
+
+46
+00:03:01,088 --> 00:03:05,070
+Print keyword dot k w list: the
+list of all keywords.
+
+47
+00:03:05,520 --> 00:03:07,312
+And len of it: how many.
+
+48
+00:03:08,017 --> 00:03:08,817
+Run it.
+
+49
+00:03:09,029 --> 00:03:15,373
+All the keywords: False, None, True, and,
+as, if, for, class, and the rest.
+
+50
+00:03:15,823 --> 00:03:17,211
+Thirty five in total.
+
+51
+00:03:17,917 --> 00:03:25,154
+Now: name equals Gyan, in quotes, so it's
+text. copy equals name, no quotes, so it
+
+52
+00:03:25,154 --> 00:03:27,272
+means the variable name.
+
+53
+00:03:27,722 --> 00:03:28,522
+Print both.
+
+54
+00:03:29,250 --> 00:03:30,050
+Run it.
+
+55
+00:03:30,262 --> 00:03:34,259
+Gyan, Gyan. copy got the
+value of the variable.
+
+56
+00:03:35,717 --> 00:03:38,631
+Now k equals Gyan, but without quotes.
+
+57
+00:03:39,317 --> 00:03:40,117
+Run it.
+
+58
+00:03:40,329 --> 00:03:43,163
+Name error: name Gyan is not defined.
+
+59
+00:03:43,613 --> 00:03:47,155
+Without quotes, Python looked for
+a variable called Gyan.
+
+60
+00:03:47,850 --> 00:03:49,843
+The fix: text needs quotes.
+
+61
+00:03:50,550 --> 00:03:51,350
+Run it.
+
+62
+00:03:51,562 --> 00:03:52,362
+No error.
+
+63
+00:03:57,017 --> 00:03:57,817
+Print k.
+
+64
+00:03:58,250 --> 00:03:59,050
+Run it.
+
+65
+00:03:59,262 --> 00:04:00,062
+Gyan.
+
+66
+00:04:04,683 --> 00:04:05,801
+What is a function?
+
+67
+00:04:06,251 --> 00:04:12,507
+A function is a ready-made piece of code. You
+give it an input, it does some work
+
+68
+00:04:12,507 --> 00:04:14,979
+inside, and gives you an output.
+
+69
+00:04:15,429 --> 00:04:21,455
+For example: abs of minus four gives
+four. abs means absolute value.
+
+70
+00:04:21,905 --> 00:04:25,099
+len of Gyan gives four: the
+number of characters.
+
+71
+00:04:25,549 --> 00:04:31,206
+There are two kinds: built-in functions that
+come with Python, and user-defined
+
+72
+00:04:31,206 --> 00:04:36,792
+functions that you write yourself with def.
+We learn those in lesson nineteen.
+
+73
+00:04:37,242 --> 00:04:43,651
+For every function, learn two things: what it
+does, and what input it needs. Give
+
+74
+00:04:43,651 --> 00:04:46,974
+the wrong input, and you get a type error.
+
+75
+00:04:47,683 --> 00:04:55,081
+File three: zero three functions dot p y.
+abs of minus four. len of Gyan. round
+
+76
+00:04:55,081 --> 00:05:01,543
+three point seven five six to one
+decimal. max of four, nine and two.
+
+77
+00:05:01,993 --> 00:05:03,954
+And type of three point five.
+
+78
+00:05:04,650 --> 00:05:05,450
+Run it.
+
+79
+00:05:05,662 --> 00:05:09,820
+Four, four, three point eight,
+nine, and class float.
+
+80
+00:05:10,270 --> 00:05:13,086
+Every function: input in, output out.
+
+81
+00:05:13,783 --> 00:05:16,329
+Now call abs with nothing inside.
+
+82
+00:05:17,017 --> 00:05:17,817
+Run it.
+
+83
+00:05:18,029 --> 00:05:22,285
+Type error: abs takes exactly
+one argument, zero given.
+
+84
+00:05:22,735 --> 00:05:24,329
+It needs an input.
+
+85
+00:05:25,017 --> 00:05:27,000
+The fix: give it one input.
+
+86
+00:05:27,450 --> 00:05:28,250
+Minus ten.
+
+87
+00:05:28,883 --> 00:05:29,683
+Run it.
+
+88
+00:05:29,895 --> 00:05:30,695
+Ten.
+
+89
+00:05:35,317 --> 00:05:37,815
+Now the function we use the most: print.
+
+90
+00:05:38,265 --> 00:05:41,601
+print with nothing inside
+prints an empty line.
+
+91
+00:05:42,051 --> 00:05:44,505
+One value: it prints that value.
+
+92
+00:05:44,955 --> 00:05:49,642
+Many values, with commas: it prints
+them with a space in between.
+
+93
+00:05:50,092 --> 00:05:57,386
+sep changes what goes between the values. sep
+equals a comma puts commas in between.
+
+94
+00:05:57,836 --> 00:06:04,484
+And end changes what goes at the end. By
+default it's a new line, so each print
+
+95
+00:06:04,484 --> 00:06:06,251
+starts on a new line.
+
+96
+00:06:06,701 --> 00:06:11,833
+So: sep goes between the values,
+end goes after the last one.
+
+97
+00:06:12,517 --> 00:06:15,466
+File four: zero four print dot p y.
+
+98
+00:06:15,916 --> 00:06:16,716
+One value.
+
+99
+00:06:17,162 --> 00:06:18,856
+Three values with commas.
+
+100
+00:06:19,306 --> 00:06:20,445
+An empty print.
+
+101
+00:06:20,895 --> 00:06:24,384
+The same three values with
+sep equals a comma.
+
+102
+00:06:24,834 --> 00:06:28,606
+And with sep equals a
+vertical bar, with spaces.
+
+103
+00:06:29,317 --> 00:06:30,117
+Run it.
+
+104
+00:06:30,329 --> 00:06:31,129
+Twelve.
+
+105
+00:06:31,092 --> 00:06:35,197
+Then twelve, fourteen point
+five, A I, with spaces.
+
+106
+00:06:35,647 --> 00:06:36,689
+An empty line.
+
+107
+00:06:37,139 --> 00:06:39,451
+Then with commas, and with bars.
+
+108
+00:06:40,150 --> 00:06:44,670
+Now end. print Hello, with
+end equals a space.
+
+109
+00:06:45,120 --> 00:06:46,312
+Then print A I.
+
+110
+00:06:46,762 --> 00:06:47,825
+Then print done.
+
+111
+00:06:48,517 --> 00:06:49,317
+Run it.
+
+112
+00:06:49,529 --> 00:06:54,997
+Hello A I, on one line, because end
+was a space, not a new line.
+
+113
+00:06:55,447 --> 00:06:57,470
+Then done, on its own line.
+
+114
+00:06:58,183 --> 00:07:04,453
+Most of the time, we print text and
+variables together. There are three ways.
+
+115
+00:07:04,903 --> 00:07:07,976
+Say name is Gyan, and lesson is three.
+
+116
+00:07:08,426 --> 00:07:13,385
+Way one: commas. Simple, but
+spaces are added for you.
+
+117
+00:07:13,835 --> 00:07:20,228
+Way two: format. Curly brackets are
+placeholders, filled in order by format.
+
+118
+00:07:20,678 --> 00:07:27,178
+Way three: the f-string. Put f before the
+quotes, and the variable names right
+
+119
+00:07:27,178 --> 00:07:31,344
+inside the curly brackets.
+Short and easy to read.
+
+120
+00:07:31,794 --> 00:07:38,050
+All three print the same thing. We'll use
+f-strings, because every A I prompt is
+
+121
+00:07:38,050 --> 00:07:39,223
+built this way.
+
+122
+00:07:39,673 --> 00:07:46,441
+One more: text over many lines needs triple
+quotes. And a number can't start with
+
+123
+00:07:46,441 --> 00:07:49,700
+zero: keep it as text, like a PIN code.
+
+124
+00:07:50,383 --> 00:07:56,560
+Last file: zero five f strings dot p y.
+name and lesson, by unpacking.
+
+125
+00:07:57,010 --> 00:07:58,335
+Way one: commas.
+
+126
+00:07:58,785 --> 00:08:01,829
+Way two: curly brackets, filled by format.
+
+127
+00:08:02,279 --> 00:08:06,850
+Way three: f before the quotes, and
+the names inside the brackets.
+
+128
+00:08:07,550 --> 00:08:08,350
+Run it.
+
+129
+00:08:08,562 --> 00:08:10,471
+The same line, three times.
+
+130
+00:08:10,921 --> 00:08:14,129
+The f-string is the shortest
+and easiest to read.
+
+131
+00:08:14,817 --> 00:08:21,547
+Now a real use. review: a customer review.
+prompt: an f-string that puts the review
+
+132
+00:08:21,547 --> 00:08:23,412
+inside the instruction.
+
+133
+00:08:23,862 --> 00:08:24,794
+Print the prompt.
+
+134
+00:08:25,483 --> 00:08:26,283
+Run it.
+
+135
+00:08:26,495 --> 00:08:29,305
+Summarise this review, and
+the review itself.
+
+136
+00:08:29,755 --> 00:08:33,740
+This is exactly how we'll send
+prompts to an L L M.
+
+137
+00:08:34,450 --> 00:08:37,018
+Text over many lines: triple quotes.
+
+138
+00:08:37,468 --> 00:08:39,079
+Line one, line two.
+
+139
+00:08:39,529 --> 00:08:40,329
+Print it.
+
+140
+00:08:40,717 --> 00:08:41,517
+Run it.
+
+141
+00:08:41,729 --> 00:08:42,529
+Two lines.
+
+142
+00:08:47,150 --> 00:08:50,557
+And a PIN code: zero one two, as a number.
+
+143
+00:08:51,250 --> 00:08:52,050
+Run it.
+
+144
+00:08:52,262 --> 00:08:57,647
+Syntax error: leading zeros in decimal
+integer literals are not permitted.
+
+145
+00:08:58,097 --> 00:09:01,224
+And because it's a syntax
+error, nothing ran.
+
+146
+00:09:01,917 --> 00:09:04,617
+The fix: keep it as text, in quotes.
+
+147
+00:09:05,317 --> 00:09:06,117
+Run it.
+
+148
+00:09:06,329 --> 00:09:07,649
+Everything runs again.
+
+149
+00:09:11,750 --> 00:09:12,550
+Print pin.
+
+150
+00:09:13,017 --> 00:09:13,817
+Run it.
+
+151
+00:09:14,029 --> 00:09:16,427
+Zero one two, with the zero kept.
+
+152
+00:09:19,417 --> 00:09:20,217
+Quick recap.
+
+153
+00:09:20,573 --> 00:09:26,487
+Comments: hash for one line, triple
+quotes for many. Python ignores them.
+
+154
+00:09:26,937 --> 00:09:32,576
+Keywords are reserved, functions have
+brackets, and text needs quotes, or it's a
+
+155
+00:09:32,576 --> 00:09:33,376
+variable.
+
+156
+00:09:33,660 --> 00:09:39,788
+A function takes an input and gives an
+output. Built-in, or written by you.
+
+157
+00:09:40,238 --> 00:09:44,219
+print: sep goes between
+values, end goes after.
+
+158
+00:09:44,669 --> 00:09:51,151
+Text plus variables: comma, format, or
+f-string. f-string is the one we use.
+
+159
+00:09:51,850 --> 00:09:52,650
+Your turn.
+
+160
+00:09:53,013 --> 00:09:58,660
+Create my card dot p y, with a docstring at
+the top saying what the file does.
+
+161
+00:09:59,110 --> 00:10:03,718
+Make three variables: your name, a
+course, and a lesson number.
+
+162
+00:10:04,168 --> 00:10:10,865
+Print them three ways: with commas, with
+format, and with an f-string. Then once
+
+163
+00:10:10,865 --> 00:10:13,879
+more with sep equals a vertical bar.
+
+164
+00:10:14,329 --> 00:10:19,143
+Post your output in the comments. The
+solution is in the course repo.
+
+165
+00:10:19,850 --> 00:10:26,665
+Next lesson: data types and type casting.
+Turning text into numbers, and numbers
+
+166
+00:10:26,665 --> 00:10:27,517
+into text.
+
+167
+00:10:27,967 --> 00:10:33,053
+Subscribe so you don't miss it.
+I'm Gyan. Keep building.
