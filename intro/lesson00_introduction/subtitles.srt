@@ -31,11 +31,11 @@ What A I agents and agentic A I are,
 with a tiny agent in code.
 
 8
-00:00:30,319 --> 00:00:31,752
+00:00:30,319 --> 00:00:31,753
 Why you should learn them.
 
 9
-00:00:32,202 --> 00:00:36,815
+00:00:32,203 --> 00:00:36,815
 The roadmap, and the full syllabus:
 what we will learn, step by step.
 
@@ -103,49 +103,49 @@ doesn't just predict, it creates new
 content.
 
 24
-00:01:36,017 --> 00:01:38,108
+00:01:36,017 --> 00:01:38,107
 So what does generative really mean?
 
 25
-00:01:38,558 --> 00:01:44,356
+00:01:38,557 --> 00:01:44,355
 Think of a dark green dog. Nobody has ever
 seen one, but you can draw it, because
 
 26
-00:01:44,356 --> 00:01:48,794
+00:01:44,355 --> 00:01:48,793
 you know what a dog looks like, and
 you know the colour green.
 
 27
-00:01:49,244 --> 00:01:55,003
+00:01:49,243 --> 00:01:55,002
 Gen A I works the same way: it learns
 patterns from huge amounts of data, then
 
 28
-00:01:55,003 --> 00:01:58,547
+00:01:55,002 --> 00:01:58,546
 combines them into something
 that never existed.
 
 29
-00:01:58,997 --> 00:02:01,137
+00:01:58,996 --> 00:02:01,136
 Compare it with traditional A I.
 
 30
-00:02:01,587 --> 00:02:06,471
+00:02:01,586 --> 00:02:06,472
 Traditional A I predicts or
 classifies. Gen A I creates.
 
 31
-00:02:06,921 --> 00:02:14,664
+00:02:06,922 --> 00:02:14,664
 For example: is this email spam or not? That's
 traditional. Write a polite reply to
 
 32
-00:02:14,664 --> 00:02:17,182
+00:02:14,664 --> 00:02:17,183
 this email? That's Gen A I.
 
 33
-00:02:17,632 --> 00:02:24,784
+00:02:17,633 --> 00:02:24,784
 Traditional A I gives a label or a number.
 Gen A I gives text, images, audio, or
 
@@ -159,7 +159,7 @@ You already know the tools: ChatGPT, Gemini,
 Claude. They run on G P T style models:
 
 36
-00:02:33,150 --> 00:02:40,530
+00:02:33,150 --> 00:02:40,531
 generative, pre-trained, transformers. We call
 them L L M s, large language models.
 
@@ -239,12 +239,12 @@ Let's see this loop in code.
 No A I yet, just plain Python.
 
 53
-00:03:57,594 --> 00:04:02,620
+00:03:57,594 --> 00:04:02,619
 Don't worry about the syntax: we learn
 every piece in the Python lessons.
 
 54
-00:04:03,070 --> 00:04:06,423
+00:04:03,069 --> 00:04:06,422
 In the terminal, we go into
 the lesson zero folder.
 
@@ -276,7 +276,7 @@ Reasoning: if it's above thirty, the
 action is A C on, otherwise A C off.
 
 61
-00:04:34,334 --> 00:04:36,536
+00:04:34,334 --> 00:04:36,537
 And action: print what we do.
 
 62
@@ -292,15 +292,15 @@ Thirty one: A C on.
 Twenty four: A C off.
 
 65
-00:04:42,598 --> 00:04:44,277
+00:04:42,598 --> 00:04:44,278
 Thirty five: A C on.
 
 66
-00:04:44,727 --> 00:04:47,246
+00:04:44,728 --> 00:04:47,247
 Read, decide, act, three times.
 
 67
-00:04:47,696 --> 00:04:49,172
+00:04:47,697 --> 00:04:49,173
 That's the agent loop.
 
 68
@@ -318,7 +318,7 @@ and count the hot ones.
 Print how many.
 
 71
-00:05:00,023 --> 00:05:05,947
+00:05:00,023 --> 00:05:05,946
 And if most rounds were hot, the agent
 learns something: start the A C earlier.
 
@@ -569,124 +569,124 @@ it, and how it works. Just like a
 classroom.
 
 126
-00:09:14,738 --> 00:09:21,571
+00:09:14,738 --> 00:09:21,505
 Then the code, in VS Code, with every line
 commented. We run it after every part and
 
 127
-00:09:21,571 --> 00:09:26,289
+00:09:21,505 --> 00:09:26,176
 see the output. Then back to the
 board for the next topic.
 
 128
-00:09:26,739 --> 00:09:32,752
+00:09:26,626 --> 00:09:32,639
 We make the common errors on purpose, read the
 message, and fix them, so you're not
 
 129
-00:09:32,752 --> 00:09:33,983
+00:09:32,639 --> 00:09:33,871
 scared of errors.
 
 130
-00:09:34,433 --> 00:09:37,750
+00:09:34,321 --> 00:09:37,637
 Every lesson ends with a recap
 and a practice task.
 
 131
-00:09:38,200 --> 00:09:45,788
+00:09:38,087 --> 00:09:45,726
 All you need is a laptop, Python and VS Code.
 No experience needed. We set them up
 
 132
-00:09:45,788 --> 00:09:47,546
+00:09:45,726 --> 00:09:47,496
 in the next lesson.
 
 133
-00:09:48,250 --> 00:09:49,050
+00:09:48,183 --> 00:09:48,983
 Quick recap.
 
 134
-00:09:49,406 --> 00:09:53,523
+00:09:49,340 --> 00:09:53,456
 A I: machines doing tasks that
 need human intelligence.
 
 135
-00:09:53,973 --> 00:10:00,786
+00:09:53,906 --> 00:10:00,720
 Gen A I creates new content: text,
 images, audio and code, using L L M s.
 
 136
-00:10:01,236 --> 00:10:07,337
+00:10:01,170 --> 00:10:07,270
 An A I agent acts: perception, reasoning,
 action and learning, in a loop.
 
 137
-00:10:07,787 --> 00:10:12,025
+00:10:07,720 --> 00:10:11,959
 Agentic A I: many agents working
 together towards a goal.
 
 138
-00:10:12,475 --> 00:10:18,799
+00:10:12,409 --> 00:10:18,732
 The roadmap: Python, data, machine learning,
 deep learning, Gen A I, agents, and
 
 139
-00:10:18,799 --> 00:10:19,668
+00:10:18,732 --> 00:10:19,602
 deployment.
 
 140
-00:10:20,118 --> 00:10:24,461
+00:10:20,052 --> 00:10:24,395
 And every lesson: board, then
 commented code, then practice.
 
 141
-00:10:25,150 --> 00:10:27,990
+00:10:25,083 --> 00:10:27,923
 Your turn. Three small tasks.
 
 142
-00:10:28,440 --> 00:10:35,828
+00:10:28,373 --> 00:10:35,761
 One: open any Gen A I tool, ChatGPT, Gemini
 or Claude, and ask it to summarise a
 
 143
-00:10:35,828 --> 00:10:40,446
+00:10:35,761 --> 00:10:40,379
 long article. That's Gen A I
 creating new content.
 
 144
-00:10:40,896 --> 00:10:46,958
+00:10:40,829 --> 00:10:46,892
 Two: think of one repetitive task in your day,
 and write its agent loop: perception,
 
 145
-00:10:46,958 --> 00:10:48,979
+00:10:46,892 --> 00:10:48,912
 reasoning, action, learning.
 
 146
-00:10:49,429 --> 00:10:55,916
+00:10:49,362 --> 00:10:55,849
 Three: after the next lesson, run the agent
 file and change the temperatures. One
 
 147
-00:10:55,916 --> 00:11:00,401
+00:10:55,849 --> 00:11:00,334
 solution, an email sorting agent,
 is in the course repo.
 
 148
-00:11:00,851 --> 00:11:04,831
+00:11:00,784 --> 00:11:04,764
 Post your answers in the
 comments. I read them.
 
 149
-00:11:05,517 --> 00:11:12,589
+00:11:05,450 --> 00:11:12,420
 Next lesson: Python and VS Code setup. We
 install everything and write our first
 
 150
-00:11:12,589 --> 00:11:13,389
+00:11:12,420 --> 00:11:13,220
 program.
 
 151
-00:11:13,746 --> 00:11:18,833
+00:11:13,567 --> 00:11:18,653
 Subscribe so you don't miss it.
 I'm Gyan. Keep building.

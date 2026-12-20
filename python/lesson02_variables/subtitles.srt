@@ -9,11 +9,11 @@ A I is done with Python libraries. To use
 them, we learn Python bottom up, and data
 
 3
-00:00:12,568 --> 00:00:14,424
+00:00:12,568 --> 00:00:14,423
 is the very first step.
 
 4
-00:00:14,874 --> 00:00:16,128
+00:00:14,873 --> 00:00:16,128
 Here's today's plan.
 
 5
@@ -21,773 +21,773 @@ Here's today's plan.
 The four types of data.
 
 6
-00:00:18,526 --> 00:00:20,363
+00:00:18,526 --> 00:00:20,362
 What a variable really is.
 
 7
-00:00:20,813 --> 00:00:24,100
+00:00:20,812 --> 00:00:24,100
 The naming rules, and the
 errors when you break them.
 
 8
-00:00:24,550 --> 00:00:25,861
+00:00:24,550 --> 00:00:25,860
 Deleting a variable.
 
 9
-00:00:26,311 --> 00:00:30,479
+00:00:26,310 --> 00:00:30,478
 And the four ways to assign values,
 with the unpacking errors.
 
 10
-00:00:30,929 --> 00:00:36,916
+00:00:30,928 --> 00:00:36,916
 As always: board first, then commented code,
 and the notes are in the course repo.
 
 11
-00:00:37,617 --> 00:00:39,324
+00:00:37,617 --> 00:00:39,220
 Let's open VS Code.
 
 12
-00:00:39,774 --> 00:00:42,397
+00:00:39,670 --> 00:00:42,293
 Code on the left, the
 terminal on the right.
 
 13
-00:00:42,847 --> 00:00:44,926
+00:00:42,743 --> 00:00:44,822
 We go into the lesson two folder.
 
 14
-00:00:45,617 --> 00:00:48,167
+00:00:45,517 --> 00:00:48,067
 First: what kinds of data are there?
 
 15
-00:00:48,617 --> 00:00:53,195
+00:00:48,517 --> 00:00:53,095
 Here's the table: the kind of data,
 examples, and its Python type.
 
 16
-00:00:53,645 --> 00:01:00,674
+00:00:53,545 --> 00:01:00,574
 Whole numbers, with no decimal point: twenty
 three, minus sixty five, even a huge
 
 17
-00:01:00,674 --> 00:01:04,319
+00:01:00,574 --> 00:01:04,219
 number. In Python: int, short for integer.
 
 18
-00:01:04,769 --> 00:01:10,675
+00:01:04,669 --> 00:01:10,575
 Numbers with a decimal point: twenty three
 point one two, or minus twenty three
 
 19
-00:01:10,675 --> 00:01:12,693
+00:01:10,575 --> 00:01:12,593
 point zero. That's a float.
 
 20
-00:01:13,143 --> 00:01:19,185
+00:01:13,043 --> 00:01:19,085
 True or False: only these two values, with a
 capital T and F. That's a bool, short
 
 21
-00:01:19,185 --> 00:01:20,069
+00:01:19,085 --> 00:01:19,969
 for boolean.
 
 22
-00:01:20,519 --> 00:01:28,203
+00:01:20,419 --> 00:01:28,329
 And text, inside quotes: a name, a word,
 anything. That's a str, short for string.
 
 23
-00:01:28,653 --> 00:01:35,353
+00:01:28,779 --> 00:01:35,478
 Careful: anything inside quotes is a string.
 Even one two three in quotes is text,
 
 24
-00:01:35,353 --> 00:01:36,415
+00:01:35,478 --> 00:01:36,541
 not a number.
 
 25
-00:01:36,865 --> 00:01:40,970
+00:01:36,991 --> 00:01:41,095
 And to check the type of any value,
 we use the type function.
 
 26
-00:01:41,683 --> 00:01:45,158
+00:01:41,783 --> 00:01:45,258
 First file: zero one data types dot p y.
 
 27
-00:01:45,608 --> 00:01:47,811
+00:01:45,708 --> 00:01:47,911
 The header comments say what it does.
 
 28
-00:01:48,261 --> 00:01:51,473
+00:01:48,361 --> 00:01:51,573
 We print the type of twenty
 three, a whole number.
 
 29
-00:01:51,923 --> 00:01:53,194
+00:01:52,023 --> 00:01:53,295
 Minus sixty five.
 
 30
-00:01:53,644 --> 00:01:56,334
+00:01:53,745 --> 00:01:56,434
 Twenty three point one
 two, with a decimal.
 
 31
-00:01:56,784 --> 00:01:58,908
+00:01:56,884 --> 00:01:59,008
 And minus twenty three point zero.
 
 32
-00:01:59,617 --> 00:02:00,417
+00:01:59,717 --> 00:02:00,517
 Run it.
 
 33
-00:02:00,629 --> 00:02:03,454
+00:02:00,729 --> 00:02:03,554
 Class int, int, float, float.
 
 34
-00:02:03,904 --> 00:02:07,706
+00:02:04,004 --> 00:02:07,806
 Point zero still counts as a
 decimal, so it's a float.
 
 35
-00:02:08,417 --> 00:02:10,350
+00:02:08,517 --> 00:02:10,450
 Now True, with a capital T.
 
 36
-00:02:10,800 --> 00:02:12,164
+00:02:10,900 --> 00:02:12,265
 Gyan, in quotes.
 
 37
-00:02:12,614 --> 00:02:14,709
+00:02:12,715 --> 00:02:14,810
 And one two three, in quotes.
 
 38
-00:02:15,417 --> 00:02:23,742
+00:02:15,517 --> 00:02:24,016
 Run it. bool, str, and str again: in quotes,
 one two three is text, not a number.
 
 39
-00:02:24,450 --> 00:02:26,135
+00:02:24,717 --> 00:02:26,402
 Now, what is a variable?
 
 40
-00:02:26,585 --> 00:02:32,838
+00:02:26,852 --> 00:02:33,105
 When you write x equals ten, Python stores the
 value ten as an object in memory, in
 
 41
-00:02:32,838 --> 00:02:33,638
+00:02:33,105 --> 00:02:33,905
 RAM.
 
 42
-00:02:33,589 --> 00:02:40,253
+00:02:33,856 --> 00:02:40,520
 Think of the object as a building. It has an
 address, its location in memory, and no
 
 43
-00:02:40,253 --> 00:02:41,998
+00:02:40,520 --> 00:02:42,265
 two objects share one.
 
 44
-00:02:42,448 --> 00:02:46,918
+00:02:42,715 --> 00:02:47,185
 And the variable, x, is just the
 name, pointing to that building.
 
 45
-00:02:47,368 --> 00:02:53,214
+00:02:47,635 --> 00:02:53,481
 The equals sign means assign, not equal: the
 name on the left, the value on the
 
 46
-00:02:53,214 --> 00:02:54,014
+00:02:53,481 --> 00:02:54,281
 right.
 
 47
-00:02:54,108 --> 00:03:01,134
+00:02:54,375 --> 00:03:01,401
 And Python is dynamic: you never write the
 type. Other languages, like Java, make
 
 48
-00:03:01,134 --> 00:03:06,512
+00:03:01,401 --> 00:03:06,779
 you write int x equals ten. Python
 decides the type by itself.
 
 49
-00:03:07,217 --> 00:03:13,690
+00:03:07,483 --> 00:03:13,957
 New file: zero two variables dot p y. x
 equals ten: the name x, pointing to the
 
 50
-00:03:13,690 --> 00:03:14,509
+00:03:13,957 --> 00:03:14,776
 value ten.
 
 51
-00:03:14,959 --> 00:03:17,888
+00:03:15,226 --> 00:03:18,154
 Print x: we use the name to get the value.
 
 52
-00:03:18,338 --> 00:03:19,510
+00:03:18,604 --> 00:03:19,777
 And print its type.
 
 53
-00:03:20,217 --> 00:03:21,017
+00:03:20,483 --> 00:03:21,283
 Run it.
 
 54
-00:03:21,229 --> 00:03:22,968
+00:03:21,495 --> 00:03:23,235
 Ten, and class int.
 
 55
-00:03:23,418 --> 00:03:26,380
+00:03:23,685 --> 00:03:26,646
 We never wrote int: Python decided.
 
 56
-00:03:27,083 --> 00:03:31,653
+00:03:27,350 --> 00:03:31,919
 Now give the same name a new
 value: x equals ten, as text.
 
 57
-00:03:32,103 --> 00:03:33,996
+00:03:32,369 --> 00:03:34,263
 And print x with its type.
 
 58
-00:03:34,683 --> 00:03:35,483
+00:03:34,950 --> 00:03:35,750
 Run it.
 
 59
-00:03:35,695 --> 00:03:39,543
+00:03:35,962 --> 00:03:40,011
 Now x is ten in words, and
 its type is str.
 
 60
-00:03:39,993 --> 00:03:41,519
+00:03:40,461 --> 00:03:41,986
 Same name, new type.
 
 61
-00:03:41,969 --> 00:03:42,977
+00:03:42,436 --> 00:03:43,443
 That's dynamic.
 
 62
-00:03:43,683 --> 00:03:51,339
+00:03:44,150 --> 00:03:51,806
 Real variables from an A I app. model: the
 model's name, a string. temperature: zero
 
 63
-00:03:51,339 --> 00:03:58,631
+00:03:51,806 --> 00:03:59,098
 point seven, a float, how creative the
 answers are. max tokens: five hundred, an
 
 64
-00:03:58,631 --> 00:04:02,732
+00:03:59,098 --> 00:04:03,199
 int, the answer length.
 stream: True, a bool.
 
 65
-00:04:03,182 --> 00:04:04,155
+00:04:03,649 --> 00:04:04,622
 Print all four.
 
 66
-00:04:04,917 --> 00:04:05,717
+00:04:05,383 --> 00:04:06,183
 Run it.
 
 67
-00:04:05,929 --> 00:04:08,266
+00:04:06,395 --> 00:04:08,733
 All four types, in one A I app.
 
 68
-00:04:08,716 --> 00:04:13,170
+00:04:09,183 --> 00:04:13,636
 You'll see exactly these
 settings when we call L L M s.
 
 69
-00:04:13,883 --> 00:04:18,527
+00:04:14,350 --> 00:04:18,993
 You can't name a variable just
 anything. There are rules.
 
 70
-00:04:18,977 --> 00:04:22,666
+00:04:19,443 --> 00:04:23,133
 Rule one: only letters, digits
 and the underscore.
 
 71
-00:04:23,116 --> 00:04:26,143
+00:04:23,583 --> 00:04:26,610
 Rule two: it must not start with a digit.
 
 72
-00:04:26,593 --> 00:04:32,745
+00:04:27,060 --> 00:04:33,211
 Rule three: no special characters, like at,
 dollar, dot, a dash, or a space.
 
 73
-00:04:33,195 --> 00:04:39,964
+00:04:33,661 --> 00:04:40,431
 Rule four: it can't be a keyword. Keywords
 like if, for and class are Python's own
 
 74
-00:04:39,964 --> 00:04:40,764
+00:04:40,431 --> 00:04:41,231
 words.
 
 75
-00:04:40,910 --> 00:04:47,422
+00:04:41,376 --> 00:04:47,888
 Rule five: names are case sensitive. Small
 age and capital Age are two different
 
 76
-00:04:47,422 --> 00:04:48,236
+00:04:47,888 --> 00:04:48,702
 variables.
 
 77
-00:04:48,686 --> 00:04:49,813
+00:04:49,152 --> 00:04:50,279
 Some examples.
 
 78
-00:04:50,263 --> 00:04:56,482
+00:04:50,729 --> 00:04:56,948
 user name with an underscore: valid. The
 style Python developers use is small
 
 79
-00:04:56,482 --> 00:04:58,501
+00:04:56,948 --> 00:04:58,967
 letters with underscores.
 
 80
-00:04:58,951 --> 00:05:03,792
+00:04:59,417 --> 00:05:04,259
 underscore count: valid. It can
 start with an underscore.
 
 81
-00:05:04,242 --> 00:05:09,798
+00:05:04,709 --> 00:05:10,265
 two model: invalid. It starts with a
 digit, so it's a syntax error.
 
 82
-00:05:10,248 --> 00:05:13,238
+00:05:10,715 --> 00:05:13,704
 class: invalid. It's a keyword.
 
 83
-00:05:13,950 --> 00:05:21,548
+00:05:14,417 --> 00:05:22,015
 File three: zero three names dot p y. user
 name with an underscore: OK. underscore
 
 84
-00:05:21,548 --> 00:05:28,961
+00:05:22,015 --> 00:05:29,427
 count: OK. model two: a digit, but not first,
 so OK. age with a small a, and Age
 
 85
-00:05:28,961 --> 00:05:32,852
+00:05:29,427 --> 00:05:33,319
 with a capital A: two different variables.
 
 86
-00:05:33,302 --> 00:05:34,259
+00:05:33,769 --> 00:05:34,728
 Print them all.
 
 87
-00:05:34,950 --> 00:05:35,750
+00:05:35,417 --> 00:05:36,217
 Run it.
 
 88
-00:05:35,962 --> 00:05:40,894
+00:05:36,429 --> 00:05:41,361
 Thirty and thirty one: age and capital
 Age are two different names.
 
 89
-00:05:41,583 --> 00:05:44,662
+00:05:42,050 --> 00:05:45,128
 Now a name that starts with
 a digit: two model.
 
 90
-00:05:45,350 --> 00:05:46,150
+00:05:45,817 --> 00:05:46,617
 Run it.
 
 91
-00:05:46,362 --> 00:05:49,149
+00:05:46,829 --> 00:05:49,616
 Syntax error: invalid decimal literal.
 
 92
-00:05:49,599 --> 00:05:54,846
+00:05:50,066 --> 00:05:55,313
 And nothing ran, not even the lines
 above, because it's a syntax error.
 
 93
-00:05:55,550 --> 00:05:59,734
+00:05:56,017 --> 00:06:00,201
 The fix: start with a letter.
 model underscore two.
 
 94
-00:06:00,450 --> 00:06:01,250
+00:06:00,917 --> 00:06:01,717
 Run it.
 
 95
-00:06:01,462 --> 00:06:02,783
+00:06:01,929 --> 00:06:03,249
 Everything runs again.
 
 96
-00:06:06,917 --> 00:06:08,783
+00:06:07,383 --> 00:06:09,250
 Now try class as a name.
 
 97
-00:06:09,483 --> 00:06:10,283
+00:06:09,950 --> 00:06:10,750
 Run it.
 
 98
-00:06:10,495 --> 00:06:16,372
+00:06:10,962 --> 00:06:16,839
 Syntax error: invalid syntax. class is
 a keyword, Python's own word.
 
 99
-00:06:17,083 --> 00:06:20,816
+00:06:17,550 --> 00:06:21,283
 The fix: add a word. class
 underscore name.
 
 100
-00:06:21,517 --> 00:06:22,317
+00:06:21,983 --> 00:06:22,783
 Run it.
 
 101
-00:06:22,529 --> 00:06:23,329
+00:06:22,995 --> 00:06:23,795
 Works.
 
 102
-00:06:27,950 --> 00:06:30,000
+00:06:28,417 --> 00:06:30,466
 And print both fixed names.
 
 103
-00:06:30,683 --> 00:06:31,483
+00:06:31,150 --> 00:06:31,950
 Run it.
 
 104
-00:06:31,695 --> 00:06:33,879
+00:06:32,162 --> 00:06:34,346
 Claude, and A I one oh one.
 
 105
-00:06:37,117 --> 00:06:42,057
+00:06:37,583 --> 00:06:42,523
 What if you don't need a variable any
 more? You delete it with del.
 
 106
-00:06:42,507 --> 00:06:44,150
+00:06:42,973 --> 00:06:44,616
 Before: a points to twelve.
 
 107
-00:06:44,600 --> 00:06:50,109
+00:06:45,066 --> 00:06:50,575
 del a removes the name. The link is
 gone, and Python frees the memory.
 
 108
-00:06:50,559 --> 00:06:56,778
+00:06:51,025 --> 00:06:57,243
 So if you use a after that, Python says:
 name error, name a is not defined.
 
 109
-00:06:57,228 --> 00:07:01,515
+00:06:57,693 --> 00:07:01,981
 You can delete many at once, with
 commas: del a comma b.
 
 110
-00:07:01,965 --> 00:07:05,018
+00:07:02,431 --> 00:07:05,484
 And to use a again, just create it again.
 
 111
-00:07:05,717 --> 00:07:08,745
+00:07:06,183 --> 00:07:09,211
 File four: zero four delete dot p y.
 
 112
-00:07:09,195 --> 00:07:14,605
+00:07:09,661 --> 00:07:15,071
 Create a and b, and print them.
 del a: delete the name a.
 
 113
-00:07:15,055 --> 00:07:15,968
+00:07:15,521 --> 00:07:16,434
 Then print b.
 
 114
-00:07:16,683 --> 00:07:17,483
+00:07:17,150 --> 00:07:17,950
 Run it.
 
 115
-00:07:17,695 --> 00:07:23,301
+00:07:18,162 --> 00:07:23,772
 Twelve and twenty five point four,
 then b alone. b is still there.
 
 116
-00:07:24,017 --> 00:07:26,437
+00:07:24,483 --> 00:07:26,903
 Now print a, after deleting it.
 
 117
-00:07:27,150 --> 00:07:27,950
+00:07:27,617 --> 00:07:28,417
 Run it.
 
 118
-00:07:28,162 --> 00:07:32,897
+00:07:28,629 --> 00:07:33,363
 The lines above ran, then: name
 error, name a is not defined.
 
 119
-00:07:33,347 --> 00:07:34,375
+00:07:33,814 --> 00:07:34,841
 It was deleted.
 
 120
-00:07:35,083 --> 00:07:38,902
+00:07:35,550 --> 00:07:39,369
 The fix: create a again. a equals fifty.
 
 121
-00:07:39,617 --> 00:07:40,417
+00:07:40,083 --> 00:07:40,883
 Run it.
 
 122
-00:07:40,629 --> 00:07:41,549
+00:07:41,095 --> 00:07:42,018
 No error now.
 
 123
-00:07:46,050 --> 00:07:46,938
+00:07:46,517 --> 00:07:47,405
 And print a.
 
 124
-00:07:47,650 --> 00:07:48,450
+00:07:48,117 --> 00:07:48,917
 Run it.
 
 125
-00:07:48,662 --> 00:07:49,462
+00:07:49,129 --> 00:07:49,929
 Fifty.
 
 126
-00:07:49,585 --> 00:07:50,653
+00:07:50,051 --> 00:07:51,120
 It works again.
 
 127
-00:07:54,050 --> 00:07:56,575
+00:07:54,517 --> 00:07:57,042
 Now, four ways to assign values.
 
 128
-00:07:57,025 --> 00:08:01,280
+00:07:57,492 --> 00:08:01,747
 One: one value to one name.
 x equals twelve.
 
 129
-00:08:01,730 --> 00:08:08,881
+00:08:02,197 --> 00:08:09,347
 Two: many values to one name. y becomes a
 tuple, a group of values. We'll learn
 
 130
-00:08:08,881 --> 00:08:11,053
+00:08:09,347 --> 00:08:11,519
 tuples in lesson eleven.
 
 131
-00:08:11,503 --> 00:08:19,874
+00:08:11,969 --> 00:08:20,340
 Three: one value to many names. a equals b
 equals c equals zero. All three are zero.
 
 132
-00:08:20,324 --> 00:08:28,005
+00:08:20,790 --> 00:08:28,471
 Four: many values to many names, matched in
 order. p gets ten, q gets twenty, r gets
 
 133
-00:08:28,005 --> 00:08:31,023
+00:08:28,471 --> 00:08:31,489
 thirty. This is called unpacking.
 
 134
-00:08:31,473 --> 00:08:38,027
+00:08:31,939 --> 00:08:38,494
 In way four, the counts must match. Three
 values but two names: value error, too
 
 135
-00:08:38,027 --> 00:08:39,830
+00:08:38,494 --> 00:08:40,296
 many values to unpack.
 
 136
-00:08:40,280 --> 00:08:46,557
+00:08:40,746 --> 00:08:47,023
 You'll use unpacking all the time in A I. For
 example, splitting data into train and
 
 137
-00:08:46,557 --> 00:08:48,799
+00:08:47,023 --> 00:08:49,265
 test sets in machine learning.
 
 138
-00:08:49,483 --> 00:08:52,787
+00:08:49,950 --> 00:08:53,253
 Last file: zero five assign dot p y.
 
 139
-00:08:53,237 --> 00:08:57,240
+00:08:53,703 --> 00:08:57,707
 Way one: x equals twelve, one
 value to one name.
 
 140
-00:08:57,690 --> 00:09:02,396
+00:08:58,157 --> 00:09:02,862
 Way two: y equals twelve,
 thirteen point five, and A I.
 
 141
-00:09:02,846 --> 00:09:04,626
+00:09:03,312 --> 00:09:05,092
 Many values to one name.
 
 142
-00:09:05,076 --> 00:09:06,599
+00:09:05,542 --> 00:09:07,066
 Print y and its type.
 
 143
-00:09:07,283 --> 00:09:08,083
+00:09:07,750 --> 00:09:08,550
 Run it.
 
 144
-00:09:08,295 --> 00:09:09,095
+00:09:08,762 --> 00:09:09,562
 Twelve.
 
 145
-00:09:09,058 --> 00:09:12,690
+00:09:09,525 --> 00:09:13,157
 Then the values in round
 brackets, and the type: tuple.
 
 146
-00:09:13,140 --> 00:09:14,424
+00:09:13,607 --> 00:09:14,891
 A group of values.
 
 147
-00:09:15,117 --> 00:09:18,944
+00:09:15,583 --> 00:09:19,411
 Way three: a equals b
 equals c equals zero.
 
 148
-00:09:19,394 --> 00:09:21,150
+00:09:19,861 --> 00:09:21,617
 One value to three names.
 
 149
-00:09:21,600 --> 00:09:26,007
+00:09:22,067 --> 00:09:26,473
 Way four: p, q, r equals
 ten, twenty, thirty.
 
 150
-00:09:26,457 --> 00:09:27,666
+00:09:26,923 --> 00:09:28,132
 Matched in order.
 
 151
-00:09:28,350 --> 00:09:29,150
+00:09:28,817 --> 00:09:29,617
 Run it.
 
 152
-00:09:29,362 --> 00:09:31,109
+00:09:29,829 --> 00:09:31,576
 Zero, zero, zero.
 
 153
-00:09:31,559 --> 00:09:37,275
+00:09:32,026 --> 00:09:37,742
 And ten, twenty, thirty: p got ten,
 q got twenty, r got thirty.
 
 154
-00:09:37,983 --> 00:09:40,699
+00:09:38,450 --> 00:09:41,166
 Now three values, but only two names.
 
 155
-00:09:41,383 --> 00:09:42,183
+00:09:41,850 --> 00:09:42,650
 Run it.
 
 156
-00:09:42,395 --> 00:09:46,285
+00:09:42,862 --> 00:09:46,752
 Value error: too many values to
 unpack, expected two.
 
 157
-00:09:47,817 --> 00:09:50,434
+00:09:48,283 --> 00:09:50,901
 The fix: three names for three values.
 
 158
-00:09:51,150 --> 00:09:51,950
+00:09:51,617 --> 00:09:52,417
 Run it.
 
 159
-00:09:52,162 --> 00:09:52,962
+00:09:52,629 --> 00:09:53,429
 No error.
 
 160
-00:09:57,583 --> 00:09:59,245
+00:09:58,050 --> 00:09:59,712
 Print m, n and o.
 
 161
-00:09:59,950 --> 00:10:00,750
+00:10:00,417 --> 00:10:01,217
 Run it.
 
 162
-00:10:00,962 --> 00:10:02,319
+00:10:01,429 --> 00:10:02,786
 One, two, three.
 
 163
-00:10:06,383 --> 00:10:07,183
+00:10:06,850 --> 00:10:07,650
 Quick recap.
 
 164
-00:10:07,540 --> 00:10:13,139
+00:10:08,006 --> 00:10:13,904
 Four types of data: int, float, bool
 and str. type tells you which.
 
 165
-00:10:13,589 --> 00:10:19,260
+00:10:14,354 --> 00:10:20,025
 A variable is a name pointing to a value
 stored in memory, and Python decides the
 
 166
-00:10:19,260 --> 00:10:20,590
+00:10:20,025 --> 00:10:21,355
 type: it's dynamic.
 
 167
-00:10:21,040 --> 00:10:27,046
+00:10:21,805 --> 00:10:27,811
 Names: letters, digits and underscore, no
 digit first, no keywords, and case
 
 168
-00:10:27,046 --> 00:10:27,846
+00:10:27,811 --> 00:10:28,611
 sensitive.
 
 169
-00:10:28,286 --> 00:10:33,179
+00:10:29,051 --> 00:10:33,944
 del removes a name. Using it after
 that gives a name error.
 
 170
-00:10:33,629 --> 00:10:37,683
+00:10:34,394 --> 00:10:38,447
 Four ways to assign, and in
 unpacking the counts must match.
 
 171
-00:10:38,383 --> 00:10:39,183
+00:10:39,150 --> 00:10:39,950
 Your turn.
 
 172
-00:10:39,546 --> 00:10:45,785
+00:10:40,313 --> 00:10:46,552
 Create my profile dot p y with four
 variables, one of each type: a name, years of
 
 173
-00:10:45,785 --> 00:10:51,331
+00:10:46,552 --> 00:10:52,098
 experience, a salary with a decimal, and
 true or false for learning A I.
 
 174
-00:10:51,781 --> 00:10:54,910
+00:10:52,548 --> 00:10:55,677
 Print them, and print the
 type of each one.
 
 175
-00:10:55,360 --> 00:11:00,961
+00:10:56,127 --> 00:11:01,727
 Then unpack three values into three names in
 one line, and try one with the wrong
 
 176
-00:11:00,961 --> 00:11:02,551
+00:11:01,727 --> 00:11:03,318
 count to see the error.
 
 177
-00:11:03,001 --> 00:11:07,815
+00:11:03,768 --> 00:11:08,582
 Post your output in the comments. The
 solution is in the course repo.
 
 178
-00:11:08,517 --> 00:11:14,355
+00:11:09,283 --> 00:11:15,121
 Next lesson: comments, keywords and print,
 and how to make your output look neat.
 
 179
-00:11:14,805 --> 00:11:19,891
+00:11:15,571 --> 00:11:20,658
 Subscribe so you don't miss it.
 I'm Gyan. Keep building.
