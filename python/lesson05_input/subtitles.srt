@@ -1,0 +1,599 @@
+1
+00:00:00,250 --> 00:00:04,445
+Welcome to Gyan Builds AI.
+Lesson five: input.
+
+2
+00:00:04,895 --> 00:00:10,861
+Until now, every value was written in the
+code. Today the user gives the values,
+
+3
+00:00:10,861 --> 00:00:12,576
+while the program runs.
+
+4
+00:00:13,026 --> 00:00:13,915
+Here's the plan.
+
+5
+00:00:14,365 --> 00:00:18,224
+What input does, and the one
+thing to remember about it.
+
+6
+00:00:18,674 --> 00:00:20,994
+Casting the input, to get numbers.
+
+7
+00:00:21,444 --> 00:00:24,837
+Joining and repeating text,
+with plus and star.
+
+8
+00:00:25,287 --> 00:00:30,458
+And a mini A I app: the user asks a
+question, and we build a prompt.
+
+9
+00:00:30,908 --> 00:00:37,174
+As always: board first, then commented code.
+The notes are in the course repo.
+
+10
+00:00:37,883 --> 00:00:39,487
+Let's open VS Code.
+
+11
+00:00:39,937 --> 00:00:42,559
+Code on the left, the
+terminal on the right.
+
+12
+00:00:43,009 --> 00:00:45,319
+We go into the lesson five folder.
+
+13
+00:00:46,017 --> 00:00:47,411
+What does input do?
+
+14
+00:00:47,861 --> 00:00:55,222
+Think of any website form: your name, your
+age, your height. Every box is an input.
+
+15
+00:00:55,222 --> 00:00:58,148
+The code behind it does the work.
+
+16
+00:00:58,598 --> 00:01:04,369
+In Python, input pauses the program, shows a
+message, called the prompt, and waits.
+
+17
+00:01:04,819 --> 00:01:10,099
+The user types, and presses Enter. The
+value goes into the variable.
+
+18
+00:01:10,549 --> 00:01:16,544
+Now the one rule to remember: input always
+gives text. Even when the user types a
+
+19
+00:01:16,544 --> 00:01:18,394
+number, you get a string.
+
+20
+00:01:18,844 --> 00:01:24,367
+So age plus one fails, with a type
+error. Text plus a number.
+
+21
+00:01:25,050 --> 00:01:31,903
+First file: zero one input dot p y. name
+equals input, with the prompt: your name.
+
+22
+00:01:32,353 --> 00:01:33,901
+Print name and its type.
+
+23
+00:01:34,351 --> 00:01:37,087
+Then age equals input: your age.
+
+24
+00:01:37,537 --> 00:01:39,016
+Print age and its type.
+
+25
+00:01:39,717 --> 00:01:40,517
+Run it.
+
+26
+00:01:40,729 --> 00:01:42,244
+It waits: your name.
+
+27
+00:01:42,694 --> 00:01:44,684
+We type Gyan, and Enter.
+
+28
+00:01:45,134 --> 00:01:47,710
+Your age: thirty, and Enter.
+
+29
+00:01:48,160 --> 00:01:49,876
+Gyan, class S T R.
+
+30
+00:01:50,326 --> 00:01:52,608
+And thirty, class S T R.
+
+31
+00:01:53,058 --> 00:01:54,682
+Even the age is text.
+
+32
+00:01:55,383 --> 00:01:56,731
+Now age plus one.
+
+33
+00:01:57,417 --> 00:01:58,217
+Run it.
+
+34
+00:01:58,429 --> 00:01:59,529
+Gyan, thirty.
+
+35
+00:01:59,979 --> 00:02:07,116
+Then: type error, can only concatenate S T
+R, not int, to S T R. age is text.
+
+36
+00:02:10,617 --> 00:02:13,218
+The fix: int of age, plus one.
+
+37
+00:02:13,917 --> 00:02:14,717
+Run it.
+
+38
+00:02:14,929 --> 00:02:16,029
+Gyan, thirty.
+
+39
+00:02:16,479 --> 00:02:17,279
+Thirty one.
+
+40
+00:02:27,117 --> 00:02:31,065
+So how do we get a number?
+Cast it, right away.
+
+41
+00:02:31,515 --> 00:02:38,978
+Wrap input inside int: int of input. Python
+runs the inside first: input gives text,
+
+42
+00:02:38,978 --> 00:02:41,821
+then int turns it into a number.
+
+43
+00:02:42,271 --> 00:02:48,954
+For a decimal, like twelve point five, use
+float. int can't read a decimal from
+
+44
+00:02:48,954 --> 00:02:50,477
+text: value error.
+
+45
+00:02:50,927 --> 00:02:57,715
+You can wrap many functions inside each other.
+Python always runs the innermost one
+
+46
+00:02:57,715 --> 00:02:59,514
+first, then moves out.
+
+47
+00:02:59,964 --> 00:03:08,501
+bool of ten is True. int of True is one.
+float of one is one point zero. And str
+
+48
+00:03:08,501 --> 00:03:09,995
+makes it text.
+
+49
+00:03:10,445 --> 00:03:17,777
+You may see eval of input in old code. Avoid
+it: it runs whatever the user types as
+
+50
+00:03:17,777 --> 00:03:22,106
+Python code, which is not
+safe. Use int or float.
+
+51
+00:03:22,817 --> 00:03:30,163
+File two: zero two cast input dot p y. exp
+equals int of input: years of experience.
+
+52
+00:03:30,613 --> 00:03:33,481
+Python runs input first, then int.
+
+53
+00:03:33,931 --> 00:03:36,597
+Print exp plus one, and its type.
+
+54
+00:03:37,283 --> 00:03:38,083
+Run it.
+
+55
+00:03:38,295 --> 00:03:40,193
+Years of experience: five.
+
+56
+00:03:40,643 --> 00:03:42,217
+Six, class int.
+
+57
+00:03:42,667 --> 00:03:43,793
+A real number now.
+
+58
+00:03:48,017 --> 00:03:51,687
+Now salary in L P A, with int of input.
+
+59
+00:03:52,137 --> 00:03:54,437
+And the user types twelve point five.
+
+60
+00:03:55,150 --> 00:03:55,950
+Run it.
+
+61
+00:03:56,162 --> 00:03:56,962
+Five.
+
+62
+00:03:56,977 --> 00:04:03,731
+Then twelve point five: value error, invalid
+literal for int with base ten. int
+
+63
+00:04:03,731 --> 00:04:05,526
+can't read a decimal.
+
+64
+00:04:08,350 --> 00:04:11,127
+The fix: float of input, for decimals.
+
+65
+00:04:11,817 --> 00:04:12,617
+Run it.
+
+66
+00:04:12,829 --> 00:04:14,396
+Five, twelve point five.
+
+67
+00:04:14,846 --> 00:04:15,646
+No error.
+
+68
+00:04:25,083 --> 00:04:27,043
+Print L P A and its type.
+
+69
+00:04:27,750 --> 00:04:28,550
+Run it.
+
+70
+00:04:28,762 --> 00:04:30,874
+Twelve point five, class float.
+
+71
+00:04:41,017 --> 00:04:48,928
+File three: zero three nested dot p y. bool
+of ten. int of bool of ten. float of
+
+72
+00:04:48,928 --> 00:04:49,728
+that.
+
+73
+00:04:49,873 --> 00:04:51,771
+And S T R of all of it.
+
+74
+00:04:52,221 --> 00:04:55,220
+Then int of True, and int of False.
+
+75
+00:04:55,917 --> 00:04:56,717
+Run it.
+
+76
+00:04:56,929 --> 00:04:57,729
+True.
+
+77
+00:04:57,699 --> 00:04:58,499
+One.
+
+78
+00:04:58,520 --> 00:04:59,670
+One point zero.
+
+79
+00:05:00,119 --> 00:05:02,001
+One point zero as text.
+
+80
+00:05:02,451 --> 00:05:06,478
+And one, zero: True is one, False is zero.
+
+81
+00:05:06,928 --> 00:05:10,163
+Each time, the innermost
+function ran first.
+
+82
+00:05:10,850 --> 00:05:13,215
+Two operators also work on text.
+
+83
+00:05:13,665 --> 00:05:21,106
+Plus joins two strings. This is called
+concatenation. Gen plus A I gives Gen A I,
+
+84
+00:05:21,106 --> 00:05:24,230
+with no space, unless you add one.
+
+85
+00:05:24,680 --> 00:05:32,128
+Star repeats a string. A dash times thirty
+draws a line. Very handy for neat output.
+
+86
+00:05:32,578 --> 00:05:40,267
+But only text plus text. Text plus a number
+is a type error. Cast the number with
+
+87
+00:05:40,267 --> 00:05:41,216
+str first.
+
+88
+00:05:41,666 --> 00:05:46,636
+And star needs a whole number: text
+times text is also an error.
+
+89
+00:05:47,350 --> 00:05:50,337
+File four: zero four join dot p y.
+
+90
+00:05:50,787 --> 00:05:52,014
+Gen plus A I.
+
+91
+00:05:52,464 --> 00:05:54,758
+Gen plus a space plus A I.
+
+92
+00:05:55,208 --> 00:05:57,476
+An equals sign times thirty.
+
+93
+00:05:57,926 --> 00:06:00,111
+A I with a space, times three.
+
+94
+00:06:00,561 --> 00:06:02,261
+And lesson equals five.
+
+95
+00:06:02,950 --> 00:06:03,750
+Run it.
+
+96
+00:06:03,962 --> 00:06:05,252
+Gen A I joined.
+
+97
+00:06:05,702 --> 00:06:07,417
+Gen A I with a space.
+
+98
+00:06:07,867 --> 00:06:10,182
+A line of thirty equals signs.
+
+99
+00:06:10,632 --> 00:06:12,261
+And A I three times.
+
+100
+00:06:12,950 --> 00:06:15,736
+Now the word lesson, plus
+the number lesson.
+
+101
+00:06:16,450 --> 00:06:17,250
+Run it.
+
+102
+00:06:17,462 --> 00:06:22,772
+Type error: can only concatenate S
+T R, not int, to S T R.
+
+103
+00:06:23,483 --> 00:06:25,474
+The fix: S T R of lesson.
+
+104
+00:06:26,183 --> 00:06:26,983
+Run it.
+
+105
+00:06:27,195 --> 00:06:27,995
+Lesson five.
+
+106
+00:06:32,583 --> 00:06:36,348
+Now let's put it together, the
+way every chat app starts.
+
+107
+00:06:36,798 --> 00:06:39,899
+Step one: input asks for the user's name.
+
+108
+00:06:40,349 --> 00:06:43,011
+Step two: input asks for the question.
+
+109
+00:06:43,461 --> 00:06:48,422
+Step three: an f-string builds the
+prompt, with both values inside.
+
+110
+00:06:48,872 --> 00:06:55,486
+Later in the course, this prompt goes to an
+L L M, and its answer comes back as
+
+111
+00:06:55,486 --> 00:06:57,746
+text. For now, we print it.
+
+112
+00:06:58,450 --> 00:07:06,252
+Last file: zero five chat dot p y. name
+equals input: your name. question equals
+
+113
+00:07:06,252 --> 00:07:08,106
+input: ask the A I.
+
+114
+00:07:08,556 --> 00:07:12,853
+Then prompt: an f-string with the
+name and the question inside.
+
+115
+00:07:13,303 --> 00:07:16,250
+Print a line, the prompt,
+and another line.
+
+116
+00:07:16,950 --> 00:07:17,750
+Run it.
+
+117
+00:07:17,962 --> 00:07:19,209
+Your name: Gyan.
+
+118
+00:07:19,659 --> 00:07:21,790
+Ask the A I: what is RAG?
+
+119
+00:07:22,240 --> 00:07:24,992
+And there's our prompt, between two lines.
+
+120
+00:07:25,441 --> 00:07:28,122
+Later, this goes to an L L M.
+
+121
+00:07:28,572 --> 00:07:30,742
+That's how every chat app starts.
+
+122
+00:07:31,450 --> 00:07:32,250
+Quick recap.
+
+123
+00:07:32,606 --> 00:07:36,285
+input shows a prompt, waits,
+and always gives text.
+
+124
+00:07:36,735 --> 00:07:41,164
+Cast it right away: int of input,
+or float for decimals.
+
+125
+00:07:41,614 --> 00:07:44,353
+Nested functions run from the inside out.
+
+126
+00:07:44,803 --> 00:07:50,923
+Plus joins text, star repeats it, and
+text plus a number needs str first.
+
+127
+00:07:51,373 --> 00:07:56,615
+And don't use eval on user
+input. Use int or float.
+
+128
+00:07:57,317 --> 00:08:01,859
+Your turn. A small one, from a
+certification exam.
+
+129
+00:08:02,309 --> 00:08:08,895
+Create service dot p y. Ask: how old were you
+on your start date? And: how old are
+
+130
+00:08:08,895 --> 00:08:09,699
+you today?
+
+131
+00:08:10,149 --> 00:08:16,862
+Print: congratulations on, the number of
+years, years of service. Use plus to join
+
+132
+00:08:16,862 --> 00:08:17,662
+the text.
+
+133
+00:08:18,049 --> 00:08:24,452
+Hint: cast both inputs to int before you
+subtract, and the result to str before you
+
+134
+00:08:24,452 --> 00:08:25,252
+join.
+
+135
+00:08:25,288 --> 00:08:30,102
+Post your output in the comments. The
+solution is in the course repo.
+
+136
+00:08:30,817 --> 00:08:37,944
+Next lesson: strings, indexing and slicing.
+Getting any character, or any part, out
+
+137
+00:08:37,944 --> 00:08:38,974
+of a string.
+
+138
+00:08:39,424 --> 00:08:44,510
+Subscribe so you don't miss it.
+I'm Gyan. Keep building.
