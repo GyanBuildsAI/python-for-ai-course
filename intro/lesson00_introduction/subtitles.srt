@@ -1,0 +1,692 @@
+1
+00:00:00,250 --> 00:00:06,875
+Welcome to Gyan Builds AI. This is the Gen A I
+and Agentic A I course, twenty twenty
+
+2
+00:00:06,875 --> 00:00:11,370
+seven edition, and this is lesson
+zero: the introduction.
+
+3
+00:00:11,820 --> 00:00:17,420
+This course takes you from zero, from your
+first line of Python, all the way to
+
+4
+00:00:17,420 --> 00:00:18,838
+building A I agents.
+
+5
+00:00:19,288 --> 00:00:20,543
+Here's today's plan.
+
+6
+00:00:20,993 --> 00:00:24,130
+What A I is, and what Gen A I is.
+
+7
+00:00:24,580 --> 00:00:29,869
+What A I agents and agentic A I are,
+with a tiny agent in code.
+
+8
+00:00:30,319 --> 00:00:31,752
+Why you should learn them.
+
+9
+00:00:32,202 --> 00:00:36,815
+The roadmap, and the full syllabus:
+what we will learn, step by step.
+
+10
+00:00:37,265 --> 00:00:39,121
+And how every lesson works.
+
+11
+00:00:39,571 --> 00:00:45,273
+Like every lesson, the notes are these
+boards, and the code is commented line by
+
+12
+00:00:45,273 --> 00:00:47,411
+line, so you can revise later.
+
+13
+00:00:48,117 --> 00:00:55,165
+Let's start with the big picture. A I, machine
+learning, deep learning and Gen A I
+
+14
+00:00:55,165 --> 00:00:58,259
+fit inside each other, like circles.
+
+15
+00:00:58,709 --> 00:01:04,902
+The biggest circle is A I: artificial
+intelligence. Software that does tasks which
+
+16
+00:01:04,902 --> 00:01:10,868
+normally need human intelligence:
+understanding language, seeing images, making
+
+17
+00:01:10,868 --> 00:01:11,668
+decisions.
+
+18
+00:01:12,074 --> 00:01:18,179
+Inside it, machine learning. Instead of
+writing every rule, the machine learns the
+
+19
+00:01:18,179 --> 00:01:19,594
+patterns from data.
+
+20
+00:01:20,044 --> 00:01:26,234
+Inside that, deep learning: neural networks,
+with many layers, loosely inspired by
+
+21
+00:01:26,234 --> 00:01:27,034
+the brain.
+
+22
+00:01:27,439 --> 00:01:34,616
+And in the centre, Gen A I: generative A I. It
+doesn't just predict, it creates new
+
+23
+00:01:34,616 --> 00:01:35,416
+content.
+
+24
+00:01:36,017 --> 00:01:38,108
+So what does generative really mean?
+
+25
+00:01:38,558 --> 00:01:44,356
+Think of a dark green dog. Nobody has ever
+seen one, but you can draw it, because
+
+26
+00:01:44,356 --> 00:01:48,794
+you know what a dog looks like, and
+you know the colour green.
+
+27
+00:01:49,244 --> 00:01:55,003
+Gen A I works the same way: it learns
+patterns from huge amounts of data, then
+
+28
+00:01:55,003 --> 00:01:58,547
+combines them into something
+that never existed.
+
+29
+00:01:58,997 --> 00:02:01,137
+Compare it with traditional A I.
+
+30
+00:02:01,587 --> 00:02:06,471
+Traditional A I predicts or
+classifies. Gen A I creates.
+
+31
+00:02:06,921 --> 00:02:14,664
+For example: is this email spam or not? That's
+traditional. Write a polite reply to
+
+32
+00:02:14,664 --> 00:02:17,182
+this email? That's Gen A I.
+
+33
+00:02:17,632 --> 00:02:24,784
+Traditional A I gives a label or a number.
+Gen A I gives text, images, audio, or
+
+34
+00:02:24,784 --> 00:02:25,584
+code.
+
+35
+00:02:25,681 --> 00:02:33,150
+You already know the tools: ChatGPT, Gemini,
+Claude. They run on G P T style models:
+
+36
+00:02:33,150 --> 00:02:40,530
+generative, pre-trained, transformers. We call
+them L L M s, large language models.
+
+37
+00:02:41,217 --> 00:02:44,728
+Now the second half of the
+course name: agentic A I.
+
+38
+00:02:45,178 --> 00:02:51,129
+A chatbot answers. You ask, it replies,
+and then you do the work yourself.
+
+39
+00:02:51,579 --> 00:02:58,334
+An A I agent acts. You give it a goal, and it
+decides the steps, uses tools, and
+
+40
+00:02:58,334 --> 00:02:59,516
+does the work.
+
+41
+00:02:59,966 --> 00:03:06,468
+An A I agent is one program doing one task on
+its own. Agentic A I is the bigger
+
+42
+00:03:06,468 --> 00:03:12,157
+idea: many agents working together,
+making decisions, to reach a goal.
+
+43
+00:03:12,607 --> 00:03:18,298
+Step one, perception: gather data from the
+surroundings. What is going on?
+
+44
+00:03:18,748 --> 00:03:23,009
+Step two, reasoning: understand
+it, and decide what to do.
+
+45
+00:03:23,459 --> 00:03:31,393
+Step three, action: do it. For an L L M agent,
+that means calling a tool or an A P
+
+46
+00:03:31,393 --> 00:03:32,193
+I.
+
+47
+00:03:32,037 --> 00:03:38,444
+Step four, learning: remember what happened,
+and improve next time. Then the loop
+
+48
+00:03:38,444 --> 00:03:39,472
+starts again.
+
+49
+00:03:39,922 --> 00:03:46,751
+Every agent follows this loop. Our example:
+a smart home. Read the temperature,
+
+50
+00:03:46,751 --> 00:03:51,591
+decide if it's too hot, switch
+the A C on, and remember.
+
+51
+00:03:52,283 --> 00:03:54,212
+Let's see this loop in code.
+
+52
+00:03:54,662 --> 00:03:57,144
+No A I yet, just plain Python.
+
+53
+00:03:57,594 --> 00:04:02,620
+Don't worry about the syntax: we learn
+every piece in the Python lessons.
+
+54
+00:04:03,070 --> 00:04:06,423
+In the terminal, we go into
+the lesson zero folder.
+
+55
+00:04:07,117 --> 00:04:10,790
+Our file: zero zero agent idea dot p y.
+
+56
+00:04:11,240 --> 00:04:17,539
+The first lines are comments: notes for
+humans, Python skips them. readings: three
+
+57
+00:04:17,539 --> 00:04:20,842
+room temperatures, fake
+data from a sensor.
+
+58
+00:04:21,292 --> 00:04:24,242
+Then a loop: one round for every reading.
+
+59
+00:04:24,692 --> 00:04:27,429
+Perception: print what the sensor reads.
+
+60
+00:04:27,879 --> 00:04:33,884
+Reasoning: if it's above thirty, the
+action is A C on, otherwise A C off.
+
+61
+00:04:34,334 --> 00:04:36,536
+And action: print what we do.
+
+62
+00:04:37,250 --> 00:04:38,050
+Run it.
+
+63
+00:04:38,262 --> 00:04:39,968
+Thirty one: A C on.
+
+64
+00:04:40,418 --> 00:04:42,148
+Twenty four: A C off.
+
+65
+00:04:42,598 --> 00:04:44,277
+Thirty five: A C on.
+
+66
+00:04:44,727 --> 00:04:47,246
+Read, decide, act, three times.
+
+67
+00:04:47,696 --> 00:04:49,172
+That's the agent loop.
+
+68
+00:04:49,883 --> 00:04:54,039
+Now step four, learning.
+hot starts at zero.
+
+69
+00:04:54,489 --> 00:04:58,264
+We look back at every round,
+and count the hot ones.
+
+70
+00:04:58,714 --> 00:04:59,573
+Print how many.
+
+71
+00:05:00,023 --> 00:05:05,947
+And if most rounds were hot, the agent
+learns something: start the A C earlier.
+
+72
+00:05:06,683 --> 00:05:07,483
+Run it.
+
+73
+00:05:07,695 --> 00:05:09,386
+Hot rounds: two of three.
+
+74
+00:05:09,836 --> 00:05:12,248
+Learned: start the A C earlier.
+
+75
+00:05:12,698 --> 00:05:18,999
+In a real A I agent, an L L M does the
+reasoning, and the actions are real tools.
+
+76
+00:05:19,449 --> 00:05:22,263
+We build exactly that later in the course.
+
+77
+00:05:22,950 --> 00:05:24,438
+So why should you learn this?
+
+78
+00:05:24,888 --> 00:05:32,284
+One: it's everywhere. Search, customer
+support, coding, office apps, banking. Every
+
+79
+00:05:32,284 --> 00:05:34,244
+company is adding A I.
+
+80
+00:05:34,694 --> 00:05:41,834
+Two: build, don't just use. Most people only
+chat with A I. You will build the apps
+
+81
+00:05:41,834 --> 00:05:43,124
+and the agents.
+
+82
+00:05:43,574 --> 00:05:51,136
+Three: jobs. A I engineer, M L engineer, Gen A
+I developer. Fewer people have these
+
+83
+00:05:51,136 --> 00:05:53,960
+skills, so they're valued more.
+
+84
+00:05:54,410 --> 00:06:00,509
+And even if you stay in your current job:
+your role plus A I. Let an agent do the
+
+85
+00:06:00,509 --> 00:06:03,596
+repetitive work, and you do the thinking.
+
+86
+00:06:04,283 --> 00:06:10,779
+Here's the roadmap. Learning A I is like a
+pipeline: every step depends on the one
+
+87
+00:06:10,779 --> 00:06:11,579
+before.
+
+88
+00:06:11,784 --> 00:06:18,758
+Step one: Python. The language we use for
+everything. This is where we start.
+
+89
+00:06:19,208 --> 00:06:26,720
+Step two: data. NumPy and pandas, to load,
+clean and understand data, because A I
+
+90
+00:06:26,720 --> 00:06:28,297
+learns from data.
+
+91
+00:06:28,747 --> 00:06:35,393
+Step three: machine learning. Models that
+learn patterns from data and predict:
+
+92
+00:06:35,393 --> 00:06:37,581
+prices, yes or no, groups.
+
+93
+00:06:38,031 --> 00:06:44,654
+Step four: deep learning. Neural networks
+for images, sequences and much harder
+
+94
+00:06:44,654 --> 00:06:45,454
+problems.
+
+95
+00:06:45,858 --> 00:06:51,758
+Step five: natural language processing, up to
+the transformer, the engine inside
+
+96
+00:06:51,758 --> 00:06:53,159
+every modern L L M.
+
+97
+00:06:53,609 --> 00:07:01,336
+Step six: L L M s and Gen A I apps. Using
+models from OpenAI, Hugging Face and
+
+98
+00:07:01,336 --> 00:07:03,615
+Ollama, with LangChain.
+
+99
+00:07:04,065 --> 00:07:10,544
+Step seven: RAG. Letting the model answer
+from your own documents, using a vector
+
+100
+00:07:10,544 --> 00:07:11,344
+database.
+
+101
+00:07:11,714 --> 00:07:19,147
+Step eight: agentic A I. Agents with tools,
+teams of agents, LangGraph, M C P and n
+
+102
+00:07:19,147 --> 00:07:19,947
+eight n.
+
+103
+00:07:20,314 --> 00:07:27,954
+And step nine: deployment. Putting your apps
+online, with Flask, FastAPI, Docker and
+
+104
+00:07:27,954 --> 00:07:28,864
+the cloud.
+
+105
+00:07:29,314 --> 00:07:35,994
+So please don't skip steps. Like school: you
+can't jump from kindergarten straight
+
+106
+00:07:35,994 --> 00:07:39,579
+to a job. Each step makes
+the next one easy.
+
+107
+00:07:40,283 --> 00:07:44,731
+And here's the full syllabus, phase by
+phase, with what you'll build.
+
+108
+00:07:45,181 --> 00:07:48,990
+The table: the phase, what you'll
+learn, and what you'll build.
+
+109
+00:07:49,440 --> 00:07:56,524
+Phase one, Python: from setup to functions,
+files and classes. You'll build a small
+
+110
+00:07:56,524 --> 00:07:57,378
+A T M app.
+
+111
+00:07:57,828 --> 00:08:02,410
+Phase two, data: NumPy, pandas,
+cleaning and charts.
+
+112
+00:08:02,860 --> 00:08:07,697
+Phase three, machine learning:
+regression, classification, clustering,
+
+113
+00:08:07,697 --> 00:08:13,501
+recommendations and forecasting, with real
+projects like salary and loan prediction.
+
+114
+00:08:13,951 --> 00:08:20,759
+Phase four, deep learning: neural networks,
+images, sequences and text. Projects
+
+115
+00:08:20,759 --> 00:08:24,248
+like customer churn and cats versus dogs.
+
+116
+00:08:24,698 --> 00:08:32,520
+Phase five, Gen A I: transformers, L L M s,
+prompts, model A P I s and RAG. You'll
+
+117
+00:08:32,520 --> 00:08:37,289
+build chatbots and a P D F
+question answering app.
+
+118
+00:08:37,739 --> 00:08:46,233
+Phase six, agentic A I: tools, Pydantic A I,
+CrewAI, LangGraph, M C P and n eight n.
+
+119
+00:08:46,233 --> 00:08:48,760
+You'll build real agents.
+
+120
+00:08:49,210 --> 00:08:55,754
+And phase seven, deployment: Flask,
+Streamlit, FastAPI, Docker and the cloud, so
+
+121
+00:08:55,754 --> 00:08:57,226
+your apps go live.
+
+122
+00:08:57,676 --> 00:09:03,619
+That's more than thirty projects in total, and
+every lesson has its notes and code.
+
+123
+00:09:04,317 --> 00:09:06,824
+Finally, how does every lesson work?
+
+124
+00:09:07,274 --> 00:09:13,453
+First the board: what it is, why we need
+it, and how it works. Just like a
+
+125
+00:09:13,453 --> 00:09:14,288
+classroom.
+
+126
+00:09:14,738 --> 00:09:21,571
+Then the code, in VS Code, with every line
+commented. We run it after every part and
+
+127
+00:09:21,571 --> 00:09:26,289
+see the output. Then back to the
+board for the next topic.
+
+128
+00:09:26,739 --> 00:09:32,752
+We make the common errors on purpose, read the
+message, and fix them, so you're not
+
+129
+00:09:32,752 --> 00:09:33,983
+scared of errors.
+
+130
+00:09:34,433 --> 00:09:37,750
+Every lesson ends with a recap
+and a practice task.
+
+131
+00:09:38,200 --> 00:09:45,788
+All you need is a laptop, Python and VS Code.
+No experience needed. We set them up
+
+132
+00:09:45,788 --> 00:09:47,546
+in the next lesson.
+
+133
+00:09:48,250 --> 00:09:49,050
+Quick recap.
+
+134
+00:09:49,406 --> 00:09:53,523
+A I: machines doing tasks that
+need human intelligence.
+
+135
+00:09:53,973 --> 00:10:00,786
+Gen A I creates new content: text,
+images, audio and code, using L L M s.
+
+136
+00:10:01,236 --> 00:10:07,337
+An A I agent acts: perception, reasoning,
+action and learning, in a loop.
+
+137
+00:10:07,787 --> 00:10:12,025
+Agentic A I: many agents working
+together towards a goal.
+
+138
+00:10:12,475 --> 00:10:18,799
+The roadmap: Python, data, machine learning,
+deep learning, Gen A I, agents, and
+
+139
+00:10:18,799 --> 00:10:19,668
+deployment.
+
+140
+00:10:20,118 --> 00:10:24,461
+And every lesson: board, then
+commented code, then practice.
+
+141
+00:10:25,150 --> 00:10:27,990
+Your turn. Three small tasks.
+
+142
+00:10:28,440 --> 00:10:35,828
+One: open any Gen A I tool, ChatGPT, Gemini
+or Claude, and ask it to summarise a
+
+143
+00:10:35,828 --> 00:10:40,446
+long article. That's Gen A I
+creating new content.
+
+144
+00:10:40,896 --> 00:10:46,958
+Two: think of one repetitive task in your day,
+and write its agent loop: perception,
+
+145
+00:10:46,958 --> 00:10:48,979
+reasoning, action, learning.
+
+146
+00:10:49,429 --> 00:10:55,916
+Three: after the next lesson, run the agent
+file and change the temperatures. One
+
+147
+00:10:55,916 --> 00:11:00,401
+solution, an email sorting agent,
+is in the course repo.
+
+148
+00:11:00,851 --> 00:11:04,831
+Post your answers in the
+comments. I read them.
+
+149
+00:11:05,517 --> 00:11:12,589
+Next lesson: Python and VS Code setup. We
+install everything and write our first
+
+150
+00:11:12,589 --> 00:11:13,389
+program.
+
+151
+00:11:13,746 --> 00:11:18,833
+Subscribe so you don't miss it.
+I'm Gyan. Keep building.
