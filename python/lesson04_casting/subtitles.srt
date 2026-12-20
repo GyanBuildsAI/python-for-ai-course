@@ -1,0 +1,640 @@
+1
+00:00:00,250 --> 00:00:06,018
+Welcome to Gyan Builds AI. Lesson four:
+data types and type casting.
+
+2
+00:00:06,468 --> 00:00:12,468
+Type casting means converting a value from
+one type to another. Like text to a
+
+3
+00:00:12,468 --> 00:00:13,268
+number.
+
+4
+00:00:13,456 --> 00:00:14,345
+Here's the plan.
+
+5
+00:00:14,795 --> 00:00:17,696
+The data types again, with type and len.
+
+6
+00:00:18,146 --> 00:00:19,702
+Casting from an int.
+
+7
+00:00:20,152 --> 00:00:21,523
+Casting from a float.
+
+8
+00:00:21,973 --> 00:00:24,979
+Casting from a string, and
+what can't be cast.
+
+9
+00:00:25,429 --> 00:00:30,532
+And why this matters in A I: almost
+everything arrives as text.
+
+10
+00:00:30,982 --> 00:00:37,248
+As always: board first, then commented code.
+The notes are in the course repo.
+
+11
+00:00:37,950 --> 00:00:39,553
+Let's open VS Code.
+
+12
+00:00:40,003 --> 00:00:42,626
+Code on the left, the
+terminal on the right.
+
+13
+00:00:43,076 --> 00:00:45,317
+We go into the lesson four folder.
+
+14
+00:00:46,017 --> 00:00:47,856
+Quick refresh from lesson two.
+
+15
+00:00:48,306 --> 00:00:49,566
+Four basic types.
+
+16
+00:00:50,016 --> 00:00:58,355
+int: whole numbers. And in Python, an int has
+no size limit. It can be as big as you
+
+17
+00:00:58,355 --> 00:00:59,155
+want.
+
+18
+00:00:59,301 --> 00:01:01,707
+float: numbers with a decimal point.
+
+19
+00:01:02,157 --> 00:01:03,819
+bool: True or False.
+
+20
+00:01:04,269 --> 00:01:06,437
+str: text, in quotes.
+
+21
+00:01:06,887 --> 00:01:14,056
+len gives the length of a string: the number
+of characters. Spaces count too. Gyan,
+
+22
+00:01:14,056 --> 00:01:15,783
+space, A I is seven.
+
+23
+00:01:16,233 --> 00:01:21,152
+But a number has no length. len of
+twenty gives a type error.
+
+24
+00:01:21,850 --> 00:01:27,930
+First file: zero one type len dot p y. big
+equals two to the power one hundred.
+
+25
+00:01:28,380 --> 00:01:29,747
+Print it, with its type.
+
+26
+00:01:30,197 --> 00:01:36,616
+Then the types of twenty three point five,
+False, and A I. name equals Gyan A I.
+
+27
+00:01:37,066 --> 00:01:38,211
+Print len of name.
+
+28
+00:01:38,917 --> 00:01:39,717
+Run it.
+
+29
+00:01:39,929 --> 00:01:47,764
+A huge number, and it's still just an int: no
+size limit. float, bool, and S T R.
+
+30
+00:01:48,214 --> 00:01:50,152
+And seven: the space counts.
+
+31
+00:01:50,850 --> 00:01:52,920
+Now len of twenty, a number.
+
+32
+00:01:53,617 --> 00:01:54,417
+Run it.
+
+33
+00:01:54,629 --> 00:01:57,804
+Type error: object of type int has no len.
+
+34
+00:01:58,254 --> 00:01:59,824
+A number has no length.
+
+35
+00:02:00,517 --> 00:02:03,191
+The fix: twenty as text, in quotes.
+
+36
+00:02:03,883 --> 00:02:04,683
+Run it.
+
+37
+00:02:04,895 --> 00:02:06,083
+Two: two characters.
+
+38
+00:02:10,350 --> 00:02:16,184
+To cast, we use the type's name as a
+function: int, float, bool, str.
+
+39
+00:02:16,634 --> 00:02:19,412
+Let's start with an int: twenty five.
+
+40
+00:02:19,862 --> 00:02:22,950
+float of twenty five gives
+twenty five point zero.
+
+41
+00:02:23,400 --> 00:02:27,414
+str of twenty five gives the
+text two five, in quotes.
+
+42
+00:02:27,864 --> 00:02:34,535
+bool of twenty five is True. Any number that
+isn't zero is True, even minus twenty
+
+43
+00:02:34,535 --> 00:02:35,335
+five.
+
+44
+00:02:35,392 --> 00:02:36,938
+Only zero is False.
+
+45
+00:02:37,388 --> 00:02:45,246
+Why cast to str? You can't join a number and
+text with plus. Python gives a type
+
+46
+00:02:45,246 --> 00:02:48,782
+error. Cast the number to str first.
+
+47
+00:02:49,483 --> 00:02:56,507
+File two: zero two from int dot p y. i equals
+twenty five. float of i. bool of i.
+
+48
+00:02:56,507 --> 00:02:59,889
+bool of minus twenty five, and of zero.
+
+49
+00:03:00,339 --> 00:03:02,783
+And str of i, with its type.
+
+50
+00:03:03,483 --> 00:03:04,283
+Run it.
+
+51
+00:03:04,495 --> 00:03:05,924
+Twenty five point zero.
+
+52
+00:03:06,374 --> 00:03:07,174
+True.
+
+53
+00:03:07,144 --> 00:03:09,942
+True and False: only zero is False.
+
+54
+00:03:10,392 --> 00:03:13,641
+And twenty five as text, class S T R.
+
+55
+00:03:14,350 --> 00:03:17,449
+Now add a number and text: i plus years.
+
+56
+00:03:18,150 --> 00:03:18,950
+Run it.
+
+57
+00:03:19,162 --> 00:03:24,285
+Type error: unsupported operand
+types for plus: int and S T R.
+
+58
+00:03:24,735 --> 00:03:26,868
+Python can't add a number to text.
+
+59
+00:03:27,583 --> 00:03:30,291
+The fix: cast i to S T R first.
+
+60
+00:03:30,983 --> 00:03:31,783
+Run it.
+
+61
+00:03:31,995 --> 00:03:33,114
+Twenty five years.
+
+62
+00:03:37,417 --> 00:03:38,654
+Now from a float.
+
+63
+00:03:39,104 --> 00:03:46,535
+int of twenty three point nine gives twenty
+three. Not twenty four! int cuts off the
+
+64
+00:03:46,535 --> 00:03:49,366
+decimal part. It does not round.
+
+65
+00:03:49,816 --> 00:03:55,661
+Same for negatives: int of minus fifty five
+point nine gives minus fifty five.
+
+66
+00:03:56,111 --> 00:04:02,151
+If you want rounding, use round. round of
+twenty three point nine gives twenty four.
+
+67
+00:04:02,601 --> 00:04:08,460
+bool: any float that isn't zero is
+True. Zero point zero is False.
+
+68
+00:04:08,910 --> 00:04:12,416
+And str of twenty three point
+one gives the text.
+
+69
+00:04:12,866 --> 00:04:15,749
+So remember: int cuts, round rounds.
+
+70
+00:04:16,450 --> 00:04:23,398
+File three: zero three from float dot p y.
+int of twenty three point nine. int of
+
+71
+00:04:23,398 --> 00:04:30,517
+minus fifty five point nine. round of twenty
+three point nine. bool of twenty three
+
+72
+00:04:30,517 --> 00:04:33,433
+point one, and of zero point zero.
+
+73
+00:04:33,883 --> 00:04:36,457
+And str of twenty three point one.
+
+74
+00:04:37,150 --> 00:04:37,950
+Run it.
+
+75
+00:04:38,162 --> 00:04:40,436
+Twenty three: cut, not rounded.
+
+76
+00:04:40,886 --> 00:04:42,043
+Minus fifty five.
+
+77
+00:04:42,493 --> 00:04:43,928
+Twenty four with round.
+
+78
+00:04:44,378 --> 00:04:45,255
+True, False.
+
+79
+00:04:45,705 --> 00:04:47,879
+And the text, class S T R.
+
+80
+00:04:48,583 --> 00:04:54,080
+Now the most important one: from a
+string. Can text become a number?
+
+81
+00:04:54,530 --> 00:04:58,336
+Only if the text is a
+number. Here's the table.
+
+82
+00:04:58,786 --> 00:05:04,717
+Text one two three: int gives one two three,
+float gives one two three point zero.
+
+83
+00:05:05,167 --> 00:05:11,267
+Text one two three point four: int fails,
+with a value error. float works.
+
+84
+00:05:11,717 --> 00:05:17,338
+To get an int from decimal text, do it in
+two steps: float first, then int.
+
+85
+00:05:17,788 --> 00:05:22,205
+Text Gyan: not a number, so
+both int and float fail.
+
+86
+00:05:22,655 --> 00:05:29,513
+The error says: invalid literal for int with
+base ten. It means: this text is not a
+
+87
+00:05:29,513 --> 00:05:30,587
+whole number.
+
+88
+00:05:31,037 --> 00:05:38,592
+And bool of text: empty text is False. Any
+other text is True. Even the word False,
+
+89
+00:05:38,592 --> 00:05:40,321
+in quotes, is True!
+
+90
+00:05:41,017 --> 00:05:48,161
+File four: zero four from S T R dot p y. int
+and float of one two three, as text.
+
+91
+00:05:48,611 --> 00:05:50,918
+And float of one two three point four.
+
+92
+00:05:51,617 --> 00:05:52,417
+Run it.
+
+93
+00:05:52,629 --> 00:05:55,564
+One two three, and one two
+three point zero.
+
+94
+00:05:56,014 --> 00:05:57,822
+Then one two three point four.
+
+95
+00:05:58,517 --> 00:06:01,937
+Now int of one two three
+point four, as text.
+
+96
+00:06:02,650 --> 00:06:03,450
+Run it.
+
+97
+00:06:03,662 --> 00:06:10,604
+Value error: invalid literal for int with
+base ten. int can't read a decimal from
+
+98
+00:06:10,604 --> 00:06:11,404
+text.
+
+99
+00:06:11,717 --> 00:06:15,750
+The fix: two steps. float first, then int.
+
+100
+00:06:16,450 --> 00:06:17,250
+Run it.
+
+101
+00:06:17,462 --> 00:06:18,320
+One two three.
+
+102
+00:06:22,850 --> 00:06:24,006
+And bool of text.
+
+103
+00:06:24,456 --> 00:06:26,200
+Empty text, and A I.
+
+104
+00:06:26,650 --> 00:06:29,397
+Then bool of the word False, in quotes.
+
+105
+00:06:30,083 --> 00:06:30,883
+Run it.
+
+106
+00:06:31,095 --> 00:06:33,520
+False for empty, True for A I.
+
+107
+00:06:33,970 --> 00:06:37,938
+And True for the word False,
+because it's not empty text.
+
+108
+00:06:38,650 --> 00:06:41,166
+Why does this matter so much for A I?
+
+109
+00:06:41,616 --> 00:06:44,654
+Because almost everything arrives as text.
+
+110
+00:06:45,104 --> 00:06:50,952
+What a user types, with input: always
+text. That's our next lesson.
+
+111
+00:06:51,402 --> 00:06:55,667
+Data from a C S V file, or a
+website: often text.
+
+112
+00:06:56,117 --> 00:07:02,443
+And an L L M's answer: always text, even when
+it's a number like four point five.
+
+113
+00:07:02,893 --> 00:07:10,119
+So before any maths, we cast: int or float.
+Text plus a number gives a type error.
+
+114
+00:07:10,817 --> 00:07:14,516
+Last file: zero five A I casting dot p y.
+
+115
+00:07:14,966 --> 00:07:21,740
+Three values, all text, like they come from
+an A I app. tokens: twelve hundred.
+
+116
+00:07:21,740 --> 00:07:25,428
+price per thousand tokens:
+zero point five.
+
+117
+00:07:25,878 --> 00:07:29,090
+And an L L M's rating: four point five.
+
+118
+00:07:29,783 --> 00:07:31,774
+Now tokens plus three hundred.
+
+119
+00:07:32,483 --> 00:07:33,283
+Run it.
+
+120
+00:07:33,495 --> 00:07:40,589
+Type error: can only concatenate S T R, not
+int, to S T R. tokens is still text.
+
+121
+00:07:41,283 --> 00:07:43,914
+The fix: int of tokens, then add.
+
+122
+00:07:44,617 --> 00:07:45,417
+Run it.
+
+123
+00:07:45,629 --> 00:07:46,636
+Fifteen hundred.
+
+124
+00:07:51,050 --> 00:07:56,204
+Now the cost: int of tokens, divided by a
+thousand, times float of price.
+
+125
+00:07:56,654 --> 00:07:58,334
+Print it with an f-string.
+
+126
+00:07:58,784 --> 00:08:01,074
+And is float of rating at least four?
+
+127
+00:08:01,783 --> 00:08:02,583
+Run it.
+
+128
+00:08:02,795 --> 00:08:04,426
+Cost: zero point six.
+
+129
+00:08:04,876 --> 00:08:06,916
+And True: a good answer.
+
+130
+00:08:07,366 --> 00:08:10,858
+Every number from an A I app
+gets cast like this.
+
+131
+00:08:11,550 --> 00:08:13,605
+Quick recap, as one table.
+
+132
+00:08:14,055 --> 00:08:20,895
+From an int: float adds point zero, bool is
+True unless it's zero, str makes it
+
+133
+00:08:20,895 --> 00:08:21,695
+text.
+
+134
+00:08:21,778 --> 00:08:28,560
+From a float: int cuts the decimal, it doesn't
+round. bool is False only for zero.
+
+135
+00:08:29,010 --> 00:08:32,450
+From number text: int and float both work.
+
+136
+00:08:32,900 --> 00:08:38,199
+From decimal text: int fails, float
+works, or do float then int.
+
+137
+00:08:38,649 --> 00:08:45,139
+From normal text: int and float fail. bool
+is True unless the text is empty.
+
+138
+00:08:45,850 --> 00:08:46,650
+Your turn.
+
+139
+00:08:47,013 --> 00:08:53,885
+Create bill dot p y. You get the quantity as
+text, forty two, and the price as text,
+
+140
+00:08:53,885 --> 00:08:56,094
+one ninety nine point five.
+
+141
+00:08:56,544 --> 00:08:59,142
+Cast them, and print the total value.
+
+142
+00:08:59,592 --> 00:09:06,567
+Then print bool of empty text, of A, of zero,
+and of three. Guess first, then run.
+
+143
+00:09:07,017 --> 00:09:11,831
+Post your output in the comments. The
+solution is in the course repo.
+
+144
+00:09:12,517 --> 00:09:19,102
+Next lesson: input. Taking values from the
+user, and casting them, exactly like
+
+145
+00:09:19,102 --> 00:09:19,902
+today.
+
+146
+00:09:20,052 --> 00:09:25,138
+Subscribe so you don't miss it.
+I'm Gyan. Keep building.
